@@ -2,6 +2,7 @@
   {
     "listing": "/posts.html",
     "items": [
+      "/posts/practical_foundations_agentic_workflows/index.html",
       "/posts/hitl_llm_agentic_pmx_workflow/index.html",
       "/posts/command_line_chatgpt/index.html",
       "/posts/bayes_map_estimation_in_r/index.html",
