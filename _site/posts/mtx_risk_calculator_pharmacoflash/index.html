@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Marian Klose">
+<meta name="dcterms.date" content="2026-10-06">
+<meta name="description" content="A written version of my three-minute talk on full Bayesian risk predictions after high-dose methotrexate, plus the discussion afterwards.">
+
+<title>MTX Risk Calculator: my PharmacoFlash at IATDMCT 2026 – Marian Klose</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../img/favicon.ico" rel="icon">
+<script src="../../site_libs/cookie-consent/cookie-consent.js"></script>
+<link href="../../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-e31584831b205ffbb2d98406f31c2a5b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-1YZKR6EN7R"></script>
+
+<script type="text/plain" cookie-consent="tracking">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-1YZKR6EN7R', { 'anonymize_ip': true});
+</script>
+
+<script type="text/javascript" charset="UTF-8">
+document.addEventListener('DOMContentLoaded', function () {
+cookieconsent.run({
+  "notice_banner_type":"simple",
+  "consent_type":"express",
+  "palette":"light",
+  "language":"en",
+  "page_load_consent_levels":["strictly-necessary"],
+  "notice_banner_reject_button_hide":false,
+  "preferences_center_close_button_hide":false,
+  "website_name":""
+  ,
+"language":"en"
+  });
+});
+</script> 
+  
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    </a>
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Marian Klose</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../publications/publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../cv/cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../posts.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">MTX Risk Calculator: my PharmacoFlash at IATDMCT 2026</h1>
+                  <div>
+        <div class="description">
+          A written version of my three-minute talk on full Bayesian risk predictions after high-dose methotrexate, plus the discussion afterwards.
+        </div>
+      </div>
+                          <div class="quarto-categories">
+                <div class="quarto-category">pharmacometrics</div>
+                <div class="quarto-category">bayesian</div>
+                <div class="quarto-category">TDM</div>
+                <div class="quarto-category">methotrexate</div>
+                <div class="quarto-category">IATDMCT</div>
+              </div>
+                  </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      <div>
+      <div class="quarto-title-meta-heading">Author</div>
+      <div class="quarto-title-meta-contents">
+               <p><a href="https://github.com/marianklose">Marian Klose</a> <a href="https://orcid.org/0009-0005-1706-6289" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+            </div>
+    </div>
+      
+      <div>
+      <div class="quarto-title-meta-heading">Published</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">October 6, 2026</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a>
+  <ul class="collapse">
+  <li><a href="#sec-slide-01" id="toc-sec-slide-01" class="nav-link" data-scroll-target="#sec-slide-01">MTX Risk Calculator</a></li>
+  </ul></li>
+  <li><a href="#from-map-to-mcmc" id="toc-from-map-to-mcmc" class="nav-link" data-scroll-target="#from-map-to-mcmc">From MAP to MCMC</a>
+  <ul class="collapse">
+  <li><a href="#sec-step-00" id="toc-sec-step-00" class="nav-link" data-scroll-target="#sec-step-00">MIPD is still stuck in the 1970s</a></li>
+  <li><a href="#sec-step-01" id="toc-sec-step-01" class="nav-link" data-scroll-target="#sec-step-01">The limitations of MAP</a></li>
+  <li><a href="#sec-step-02" id="toc-sec-step-02" class="nav-link" data-scroll-target="#sec-step-02">Full Bayesian inference with MCMC</a></li>
+  </ul></li>
+  <li><a href="#case-example-high-dose-methotrexate" id="toc-case-example-high-dose-methotrexate" class="nav-link" data-scroll-target="#case-example-high-dose-methotrexate">Case example: high-dose methotrexate</a>
+  <ul class="collapse">
+  <li><a href="#sec-step-03" id="toc-sec-step-03" class="nav-link" data-scroll-target="#sec-step-03">High-dose methotrexate in CNS lymphoma</a></li>
+  <li><a href="#sec-step-04" id="toc-sec-step-04" class="nav-link" data-scroll-target="#sec-step-04">A vicious cycle</a></li>
+  <li><a href="#sec-step-05" id="toc-sec-step-05" class="nav-link" data-scroll-target="#sec-step-05">Delayed elimination</a></li>
+  <li><a href="#sec-step-06" id="toc-sec-step-06" class="nav-link" data-scroll-target="#sec-step-06">Severe toxicity</a></li>
+  <li><a href="#sec-step-07" id="toc-sec-step-07" class="nav-link" data-scroll-target="#sec-step-07">Rescue is a judgment call</a></li>
+  </ul></li>
+  <li><a href="#from-model-to-app" id="toc-from-model-to-app" class="nav-link" data-scroll-target="#from-model-to-app">From model to app</a>
+  <ul class="collapse">
+  <li><a href="#sec-step-08" id="toc-sec-step-08" class="nav-link" data-scroll-target="#sec-step-08">A population PK model</a></li>
+  <li><a href="#sec-step-09" id="toc-sec-step-09" class="nav-link" data-scroll-target="#sec-step-09">Full Bayesian inference in Stan</a></li>
+  <li><a href="#sec-step-10" id="toc-sec-step-10" class="nav-link" data-scroll-target="#sec-step-10">The MTX Risk Calculator</a></li>
+  </ul></li>
+  <li><a href="#the-app-in-action" id="toc-the-app-in-action" class="nav-link" data-scroll-target="#the-app-in-action">The app in action</a>
+  <ul class="collapse">
+  <li><a href="#sec-step-11" id="toc-sec-step-11" class="nav-link" data-scroll-target="#sec-step-11">A walk through the app</a></li>
+  <li><a href="#sec-step-12" id="toc-sec-step-12" class="nav-link" data-scroll-target="#sec-step-12">Adding a patient</a></li>
+  <li><a href="#sec-step-13" id="toc-sec-step-13" class="nav-link" data-scroll-target="#sec-step-13">Adding dosing events</a></li>
+  <li><a href="#sec-step-14" id="toc-sec-step-14" class="nav-link" data-scroll-target="#sec-step-14">Adding biomarkers and TDM data</a></li>
+  <li><a href="#sec-step-15" id="toc-sec-step-15" class="nav-link" data-scroll-target="#sec-step-15">Starting the risk estimation</a></li>
+  <li><a href="#sec-step-16" id="toc-sec-step-16" class="nav-link" data-scroll-target="#sec-step-16">Probabilistic forecasts and risk scores</a></li>
+  </ul></li>
+  <li><a href="#acknowledgements" id="toc-acknowledgements" class="nav-link" data-scroll-target="#acknowledgements">Acknowledgements</a>
+  <ul class="collapse">
+  <li><a href="#sec-step-17" id="toc-sec-step-17" class="nav-link" data-scroll-target="#sec-step-17">Try it yourself</a></li>
+  </ul></li>
+  <li><a href="#from-the-discussion" id="toc-from-the-discussion" class="nav-link" data-scroll-target="#from-the-discussion">From the discussion</a>
+  <ul class="collapse">
+  <li><a href="#how-should-clinical-policies-be-adapted" id="toc-how-should-clinical-policies-be-adapted" class="nav-link" data-scroll-target="#how-should-clinical-policies-be-adapted">How should clinical policies be adapted?</a></li>
+  <li><a href="#can-clinicians-wait-a-minute-for-the-result" id="toc-can-clinicians-wait-a-minute-for-the-result" class="nav-link" data-scroll-target="#can-clinicians-wait-a-minute-for-the-result">Can clinicians wait a minute for the result?</a></li>
+  <li><a href="#is-there-actually-a-bias-between-map-and-full-bayesian-approaches" id="toc-is-there-actually-a-bias-between-map-and-full-bayesian-approaches" class="nav-link" data-scroll-target="#is-there-actually-a-bias-between-map-and-full-bayesian-approaches">Is there actually a bias between MAP and full Bayesian approaches?</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content quarto-banner-title-block" id="quarto-document-content">
+
+
+
+
+
+<p>On <strong>29 September 2026</strong>, I gave a PharmacoFlash talk in the pharmacometrics session at <strong>IATDMCT &amp; SFPT 2026</strong> in Rennes: three minutes of talk plus two minutes of discussion. We ended up with a spontaneous panel discussion and more time for questions than planned. I thought it would be nice to share both the talk and the main points from that discussion.</p>
+<p>The talk is about the <strong><a href="https://mtxriskcalculator.bcp.fu-berlin.de">MTX Risk Calculator</a></strong>, a free web-based app for individualized risk predictions after high-dose methotrexate. The deck is essentially one slide that builds up click by click, so each image below shows the slide after one more click.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>How this post was written
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>This post is based on a transcript of my spoken talk and my recollection of the discussion.</strong> I gave the transcript and the slides to an LLM and asked it to turn them into this post, staying close to what I said but making it grammatically correct and readable. The discussion section summarizes the questions and my answers from memory, so it is not a verbatim record.</p>
+</div>
+</div>
+<section id="introduction" class="level1">
+<h1>Introduction</h1>
+<section id="sec-slide-01" class="level2">
+<h2 class="anchored" data-anchor-id="sec-slide-01">MTX Risk Calculator</h2>
+<p><a href="media/slides/slide-01.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="media/slides/slide-01.png" class="img-fluid" style="width:100.0%" alt="Title slide: MTX Risk Calculator, a full Bayesian NLME-based decision support tool for individualized risk predictions after high-dose methotrexate in CNS lymphoma."></a></p>
+<p>It is my pleasure to talk about the MTX Risk Calculator, a full Bayesian NLME-based decision support tool for individualized risk predictions after high-dose methotrexate (MTX) in CNS lymphoma.</p>
+</section>
+</section>
+<section id="from-map-to-mcmc" class="level1">
+<h1>From MAP to MCMC</h1>
+<section id="sec-step-00" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-00">MIPD is still stuck in the 1970s</h2>
+<p><a href="media/slides/slide-02-step-00.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="media/slides/slide-02-step-00.png" class="img-fluid" style="width:100.0%" alt="The 1979 paper Forecasting individual pharmacokinetics by Sheiner, Beal, Rosenberg, and Marathe, introducing MAP forecasting."></a></p>
+<p>Model-informed precision dosing (MIPD) is still stuck in the 1970s. That is when Lewis Sheiner and Stuart Beal introduced the concept of maximum a posteriori (MAP) Bayesian forecasting to our field <span class="citation" data-cites="sheinerForecastingIndividualPharmacokinetics1979">(<a href="#ref-sheinerForecastingIndividualPharmacokinetics1979" role="doc-biblioref">Sheiner et al. 1979</a>)</span>. More than 40 years later, it is still the predominant approach in MIPD.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Don’t get me wrong
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>I know “stuck in the 1970s” is a catchy line. The work of Sheiner and Beal was really important and revolutionary at the time, and MAP forecasting was a perfect fit for the computing power available in the 1970s. My point is simply that the computing power we have today allows us to go further.</p>
+</div>
+</div>
+</section>
+<section id="sec-step-01" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-01">The limitations of MAP</h2>
+<p><a href="media/slides/slide-02-step-01.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="media/slides/slide-02-step-01.png" class="img-fluid" style="width:100.0%" alt="MAP forecasting gives a point estimate, with biased predictions and ignored uncertainty."></a></p>
+<p>However, there are clear limitations. MAP estimation can bias predictions <span class="citation" data-cites="maierBayesianDataAssimilation2020">(<a href="#ref-maierBayesianDataAssimilation2020" role="doc-biblioref">Maier et al. 2020</a>)</span>, and it completely ignores predictive uncertainty. But isn’t clinical decision-making inherently based on risks and probabilities?</p>
+</section>
+<section id="sec-step-02" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-02">Full Bayesian inference with MCMC</h2>
+<p><a href="media/slides/slide-02-step-02.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="media/slides/slide-02-step-02.png" class="img-fluid" style="width:100.0%" alt="From 1979 to 2026: MCMC samples the full posterior, giving unbiased predictions and quantified uncertainty."></a></p>
+<p>This is why I argue that we should move towards full Bayesian approaches, such as Markov chain Monte Carlo (MCMC), which are unbiased and naturally quantify uncertainty.</p>
+</section>
+</section>
+<section id="case-example-high-dose-methotrexate" class="level1">
+<h1>Case example: high-dose methotrexate</h1>
+<section id="sec-step-03" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-03">High-dose methotrexate in CNS lymphoma</h2>
+<p><a href="media/slides/slide-02-step-03.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img src="media/slides/slide-02-step-03.png" class="img-fluid" style="width:100.0%" alt="Case example: high-dose methotrexate as first-line treatment of CNS lymphoma, 3 to 8 g per square metre over 2 to 4 hours."></a></p>
+<p>Let me illustrate this with a case example. High-dose methotrexate is a first-line treatment for CNS lymphoma and other malignancies. We infuse several grams intravenously over a couple of hours. However, there is a catch: methotrexate is renally cleared,</p>
+</section>
+<section id="sec-step-04" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-04">A vicious cycle</h2>
+<p><a href="media/slides/slide-02-step-04.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img src="media/slides/slide-02-step-04.png" class="img-fluid" style="width:100.0%" alt="A cycle between renal clearance and nephrotoxic side effects."></a></p>
+<p>while it also has nephrotoxic effects. For some patients, this can lead to a vicious cycle, which is a real worry for clinicians.</p>
+</section>
+<section id="sec-step-05" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-05">Delayed elimination</h2>
+<p><a href="media/slides/slide-02-step-05.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7"><img src="media/slides/slide-02-step-05.png" class="img-fluid" style="width:100.0%" alt="Delayed elimination: more than 72 hours until methotrexate falls below 0.2 micromolar."></a></p>
+<p>We classify a patient as having so-called delayed elimination when it takes more than 72 hours, or three days, for the methotrexate concentration to drop below 0.2 µM.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Other definitions of delayed elimination
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This is not the only definition of delayed elimination. Some hospitals, for example, wait until the methotrexate concentration has dropped below 0.1 µM, and the exact threshold depends on the guideline being followed. For this work, we stuck to the definition above.</p>
+</div>
+</div>
+</section>
+<section id="sec-step-06" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-06">Severe toxicity</h2>
+<p><a href="media/slides/slide-02-step-06.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8"><img src="media/slides/slide-02-step-06.png" class="img-fluid" style="width:100.0%" alt="Delayed elimination leads to severe toxicity: acute kidney injury, myelosuppression, and mucositis."></a></p>
+<p>This state is associated with severe toxicity, such as acute kidney injury, myelosuppression, mucositis, hepatotoxicity, and neurotoxicity, which can potentially be fatal.</p>
+</section>
+<section id="sec-step-07" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-07">Rescue is a judgment call</h2>
+<p><a href="media/slides/slide-02-step-07.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9"><img src="media/slides/slide-02-step-07.png" class="img-fluid" style="width:100.0%" alt="Rescue with intensified leucovorin or glucarpidase is a judgment call."></a></p>
+<p>Clinicians therefore have to make a judgment call. Do they want to intensify leucovorin rescue early on after administration? And/or do they want to rely on a last-resort enzyme called glucarpidase? Glucarpidase rapidly hydrolyzes methotrexate, but it is also quite costly, at up to €100,000 per therapy.</p>
+</section>
+</section>
+<section id="from-model-to-app" class="level1">
+<h1>From model to app</h1>
+<section id="sec-step-08" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-08">A population PK model</h2>
+<p><a href="media/slides/slide-02-step-08.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img src="media/slides/slide-02-step-08.png" class="img-fluid" style="width:100.0%" alt="Population PK model in NONMEM based on 176 patients with CNS lymphoma and 3,891 TDM samples."></a></p>
+<p>We wanted to support this judgment call. So we developed a population pharmacokinetic (PK) model in NONMEM based on clinical routine data from our collaboration partners at the Klinikum Stuttgart,</p>
+</section>
+<section id="sec-step-09" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-09">Full Bayesian inference in Stan</h2>
+<p><a href="media/slides/slide-02-step-09.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img src="media/slides/slide-02-step-09.png" class="img-fluid" style="width:100.0%" alt="Full Bayesian inference with Stan and Torsten, from prior to posterior."></a></p>
+<p>then transferred the model to full Bayesian inference software, Stan and Torsten,</p>
+</section>
+<section id="sec-step-10" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-10">The MTX Risk Calculator</h2>
+<p><a href="media/slides/slide-02-step-10.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img src="media/slides/slide-02-step-10.png" class="img-fluid" style="width:100.0%" alt="The MTX Risk Calculator, a free web-based R Shiny app, showing the probability of delayed elimination."></a></p>
+<p>and finally wrapped an R Shiny app around it, which makes this functionality available to the attending clinicians.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Similar tools already out there
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>We are not the first to bring model-informed decision support for high-dose methotrexate to the clinic. A great example is <a href="https://mtxpk.org">MTXPK.org</a> by Taylor et al. <span class="citation" data-cites="taylorMTXPKorgClinicalDecision2020">(<a href="#ref-taylorMTXPKorgClinicalDecision2020" role="doc-biblioref">Taylor et al. 2020</a>)</span>, a more sophisticated app that, for example, supports decisions on the use of glucarpidase. It is currently MAP-based and does not quantify uncertainty, but it shows nicely what is already possible and that other concepts are heading in a similar direction.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="the-app-in-action" class="level1">
+<h1>The app in action</h1>
+<section id="sec-step-11" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-11">A walk through the app</h2>
+<p><a href="media/slides/slide-02-step-11.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img src="media/slides/slide-02-step-11.png" class="img-fluid" style="width:100.0%" alt="The empty MTX Risk Calculator interface."></a></p>
+<p>In the next minute, I would like to walk you through the MTX Risk Calculator. But please be aware that this is not a medical device and that it is still under active development, so please do not use it at the bedside yet.</p>
+</section>
+<section id="sec-step-12" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-12">Adding a patient</h2>
+<p><a href="media/slides/slide-02-step-12.png" class="lightbox" data-gallery="quarto-lightbox-gallery-14"><img src="media/slides/slide-02-step-12.png" class="img-fluid" style="width:100.0%" alt="The app after entering patient characteristics."></a></p>
+<p>First of all, you can add a patient,</p>
+</section>
+<section id="sec-step-13" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-13">Adding dosing events</h2>
+<p><a href="media/slides/slide-02-step-13.png" class="lightbox" data-gallery="quarto-lightbox-gallery-15"><img src="media/slides/slide-02-step-13.png" class="img-fluid" style="width:100.0%" alt="The app after entering dose and infusion duration."></a></p>
+<p>add dosing events,</p>
+</section>
+<section id="sec-step-14" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-14">Adding biomarkers and TDM data</h2>
+<p><a href="media/slides/slide-02-step-14.png" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img src="media/slides/slide-02-step-14.png" class="img-fluid" style="width:100.0%" alt="The app after entering methotrexate concentrations and laboratory values."></a></p>
+<p>and add biomarkers and therapeutic drug monitoring (TDM) data. After you submit each pop-up, you directly get a visual confirmation of what you have just entered.</p>
+</section>
+<section id="sec-step-15" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-15">Starting the risk estimation</h2>
+<p><a href="media/slides/slide-02-step-15.png" class="lightbox" data-gallery="quarto-lightbox-gallery-17"><img src="media/slides/slide-02-step-15.png" class="img-fluid" style="width:100.0%" alt="Starting the risk estimation in the app."></a></p>
+<p>Finally, when you hit “Start risk estimation”, you do not need to wait longer than a minute</p>
+</section>
+<section id="sec-step-16" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-16">Probabilistic forecasts and risk scores</h2>
+<p><a href="media/slides/slide-02-step-16.png" class="lightbox" data-gallery="quarto-lightbox-gallery-18"><img src="media/slides/slide-02-step-16.png" class="img-fluid" style="width:100.0%" alt="App output: predicted methotrexate concentration-time profile with prediction interval, distribution of the time to reach 0.2 micromolar, and risk scores."></a></p>
+<p>to see a probabilistic forecast based on full Bayesian inference. It does not only give you a point prediction, but also a full prediction interval, which tells you whether the data are sufficient to act upon or not.</p>
+<p>You also get the expected distribution of the time to reach 0.2 µM. You can see that even with two TDM samples, this distribution is quite wide, showing that there is still a lot of uncertainty.</p>
+<p>Finally, we derive risk scores from this. In this case, the patient has a high risk of delayed elimination. However, the strict FDA and EMA requirements for a glucarpidase indication are unlikely to be met later on.</p>
+</section>
+</section>
+<section id="acknowledgements" class="level1">
+<h1>Acknowledgements</h1>
+<section id="sec-step-17" class="level2">
+<h2 class="anchored" data-anchor-id="sec-step-17">Try it yourself</h2>
+<p><a href="media/slides/slide-02-step-17.png" class="lightbox" data-gallery="quarto-lightbox-gallery-19"><img src="media/slides/slide-02-step-17.png" class="img-fluid" style="width:100.0%" alt="QR code to the MTX Risk Calculator at mtxriskcalculator.bcp.fu-berlin.de, and the collaborators."></a></p>
+<p>With that, I am at the end of my talk. I would like to thank everyone who supported me: my supervisor, Prof.&nbsp;Dr.&nbsp;Charlotte Kloft, my co-supervisor, Prof.&nbsp;Dr.&nbsp;Wilhelm Huisinga, and our collaboration partners, Prof.&nbsp;Dr.&nbsp;Gerald Illerhaus and Dr.&nbsp;Dominik Marschner. Thanks also to all members of Prof.&nbsp;Kloft’s working group, and to the PharMetrX graduate research training program for networking opportunities, financial support, and great exchange. Thank you very much!</p>
+<p>If you would like to try it yourself, the <strong><a href="https://mtxriskcalculator.bcp.fu-berlin.de">MTX Risk Calculator</a></strong> is freely available. And again: it is not a medical device, so please do not use it for clinical decisions.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Feedback is very welcome
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>I am happy to receive feedback on what we can improve, or to hear your opinion on this topic in general. Feel free to reach out to me at <a href="mailto:marian.klose@fu-berlin.de">marian.klose@fu-berlin.de</a>.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="from-the-discussion" class="level1">
+<h1>From the discussion</h1>
+<p>There were several good questions after the talk and in the panel discussion. Here are the three main points as I remember them, together with my answers.</p>
+<section id="how-should-clinical-policies-be-adapted" class="level2">
+<h2 class="anchored" data-anchor-id="how-should-clinical-policies-be-adapted">How should clinical policies be adapted?</h2>
+<p>One question was about how policies should be adapted: when should we act, and based on what? Of course, we do not have any efficacy or safety data to back this up yet. But I think it is much better if hospitals or guideline authors base their decisions on the risk of, for example, delayed elimination, or even better, on the risk of efficacy and safety outcomes. If you are very sure that the risk of a severe outcome or toxicity event is below, say, 0.1%, maybe you can send the patient home. Where exactly to draw that line depends on the hospital, the clinicians, and the guidelines, and on how much risk they are willing to take. We also need studies to establish the cutoffs.</p>
+<p>What I argue against is the current practice of basing decisions on a TDM sample at a fixed time point, for example whether the concentration exceeds a certain value at 24 hours. This does not take into account the impact of different covariates and the other available data, and the same value can mean different things for different patients. The same concentration at a given time can correspond to a different underlying risk, for example once we also consider renal function or other risk markers. I think that relying on these TDM-based cutoff values without taking all the other risk factors into account is largely a historical habit. We were typically not able to calculate a patient’s individual risk easily, and there were not enough data to back up a risk-based approach. With MIPD, we can now actually derive that probability. Using it would mean a real switch in mindset.</p>
+</section>
+<section id="can-clinicians-wait-a-minute-for-the-result" class="level2">
+<h2 class="anchored" data-anchor-id="can-clinicians-wait-a-minute-for-the-result">Can clinicians wait a minute for the result?</h2>
+<p>Attendees from InsightRx and Zachary Taylor from <a href="https://mtxpk.org">MTXPK.org</a>, another great platform that builds more sophisticated apps of this kind, asked whether clinicians can really wait a minute to get the results. Usability really matters, and I agree that a minute of waiting is problematic from a UX perspective.</p>
+<p>However, we also have to keep in mind how long it takes to get the TDM samples in the first place. Ideally, with integration into the electronic health record (EHR), the full Bayesian forecast and the risk scores could be computed automatically as soon as the TDM results are uploaded. They would then already be available when the clinician looks at the patient. Maybe this is naive: I lack the experience to judge whether this is feasible, and whether the data in the EHR are maintained well enough for this. But I still think we should aim for this kind of automatic integration, and rely on full Bayesian approaches that are unbiased and quantify uncertainty, because this is really essential.</p>
+</section>
+<section id="is-there-actually-a-bias-between-map-and-full-bayesian-approaches" class="level2">
+<h2 class="anchored" data-anchor-id="is-there-actually-a-bias-between-map-and-full-bayesian-approaches">Is there actually a bias between MAP and full Bayesian approaches?</h2>
+<p>I was also asked whether we actually see a bias between MAP and full Bayesian approaches. I had to admit that in our own analysis, which is currently under review, we did not see any bias in the point estimates. However, we definitely saw that ignoring uncertainty can have an impact on decision-making, and we show this in our paper, which will hopefully be published soon. Especially early on, relying on overconfident MAP predictions can lead to worse decisions.</p>
+<p>So in simple PK models, the point estimates might not be that biased. Corinna Maier et al.&nbsp;did show clear biases in more nonlinear PK/PD models <span class="citation" data-cites="maierBayesianDataAssimilation2020">(<a href="#ref-maierBayesianDataAssimilation2020" role="doc-biblioref">Maier et al. 2020</a>)</span>. The question is how you can tell a priori whether your model is nonlinear enough to be biased. I think this is a tough challenge, and in the end, that is one more reason why I argue we should use full Bayesian approaches more.</p>
+<p>Thanks again to everyone who asked questions and joined the discussion! If you have comments or corrections, please let me know.</p>
+
+
+
+</section>
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-maierBayesianDataAssimilation2020" class="csl-entry" role="listitem">
+Maier, Corinna, Niklas Hartung, Jana de Wiljes, Charlotte Kloft, and Wilhelm Huisinga. 2020. <span>“Bayesian <span>Data Assimilation</span> to <span>Support Informed Decision Making</span> in <span>Individualized Chemotherapy</span>.”</span> <em>CPT: Pharmacometrics &amp; Systems Pharmacology</em> 9 (3): 153–64. <a href="https://doi.org/10.1002/psp4.12492">https://doi.org/10.1002/psp4.12492</a>.
+</div>
+<div id="ref-sheinerForecastingIndividualPharmacokinetics1979" class="csl-entry" role="listitem">
+Sheiner, Lewis B., Stuart Beal, Barr Rosenberg, and Vinay V. Marathe. 1979. <span>“Forecasting Individual Pharmacokinetics.”</span> <em>Clinical Pharmacology &amp; Therapeutics</em> 26 (3): 294–305. <a href="https://doi.org/10.1002/cpt1979263294">https://doi.org/10.1002/cpt1979263294</a>.
+</div>
+<div id="ref-taylorMTXPKorgClinicalDecision2020" class="csl-entry" role="listitem">
+Taylor, Zachary L., Tomoyuki Mizuno, Nieko C. Punt, Balaji Baskaran, Adriana Navarro Sainz, William Shuman, Nicholas Felicelli, Alexander A. Vinks, Jesper Heldrup, and Laura B. Ramsey. 2020. <span>“<span>MTXPK</span>.org: <span>A Clinical Decision Support Tool Evaluating High-Dose Methotrexate Pharmacokinetics</span> to <span>Inform Post-Infusion Care</span> and <span>Use</span> of <span>Glucarpidase</span>.”</span> <em>Clinical Pharmacology &amp; Therapeutics</em> 108 (3): 635–43. <a href="https://doi.org/10.1002/cpt.1957">https://doi.org/10.1002/cpt.1957</a>.
+</div>
+</div></section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<input type="hidden" id="giscus-base-theme" value="light">
+<input type="hidden" id="giscus-alt-theme" value="dark">
+<script>
+  function loadGiscus() {
+    // Function to get the theme based on body class
+    const getTheme = () => {
+      let baseTheme = document.getElementById('giscus-base-theme').value;
+      let altTheme = document.getElementById('giscus-alt-theme').value;
+      return document.body.classList.contains('quarto-dark') ? altTheme : baseTheme;
+    };
+    const script = document.createElement("script");
+    script.src = "https://giscus.app/client.js";
+    script.async = true;
+    script.dataset.repo = "marianklose/personal-website";
+    script.dataset.repoId = "R_kgDOLLh1WA";
+    script.dataset.category = "Comments";
+    script.dataset.categoryId = "DIC_kwDOLLh1WM4CjMUX";
+    script.dataset.mapping = "pathname";
+    script.dataset.reactionsEnabled = "1";
+    script.dataset.emitMetadata = "0";
+    script.dataset.inputPosition = "bottom";
+    script.dataset.theme = getTheme();
+    script.dataset.lang = "en";
+    script.crossOrigin = "anonymous";
+    // Append the script to the desired div instead of at the end of the body
+    document.getElementById("quarto-content").appendChild(script);
+  }
+  loadGiscus();
+</script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+
+<div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>
