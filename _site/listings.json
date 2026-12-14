@@ -2,6 +2,7 @@
   {
     "listing": "/posts.html",
     "items": [
+      "/posts/thoughts_agentic_ai_pharmacometrics/index.html",
       "/posts/mtx_risk_calculator_pharmacoflash/index.html",
       "/posts/practical_foundations_agentic_workflows/index.html",
       "/posts/hitl_llm_agentic_pmx_workflow/index.html",
