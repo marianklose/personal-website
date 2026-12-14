@@ -210,6 +210,14 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="../../styles.css">
+<meta property="og:title" content="My attempt to understand the NLME estimation algorithm behind NONMEM – Marian Klose">
+<meta property="og:description" content="An R-based reproduction using straight-line equations.">
+<meta property="og:image" content="https://marian-klose.com/posts/understanding_nlme_estimation/preview_reduced.jpg">
+<meta property="og:site_name" content="Marian Klose">
+<meta name="twitter:title" content="My attempt to understand the NLME estimation algorithm behind NONMEM – Marian Klose">
+<meta name="twitter:description" content="An R-based reproduction using straight-line equations.">
+<meta name="twitter:image" content="https://marian-klose.com/posts/understanding_nlme_estimation/preview_reduced.jpg">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -4282,7 +4290,7 @@ Algorithm Behind NONMEM.”</span> January 11, 2025. <a href="https://marian-klo
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/marian-klose\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

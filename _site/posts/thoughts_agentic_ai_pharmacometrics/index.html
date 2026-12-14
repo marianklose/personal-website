@@ -8,7 +8,7 @@
 
 <meta name="author" content="Marian Klose">
 <meta name="dcterms.date" content="2026-12-14">
-<meta name="description" content="Ten personal thoughts on where agentic AI is taking our field, and where I am unsure.">
+<meta name="description" content="Ten personal thoughts on where agentic AI is heading in our field">
 
 <title>Some thoughts on agentic AI in pharmacometrics – Marian Klose</title>
 <style>
@@ -47,6 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../../site_libs/bootstrap/bootstrap-e31584831b205ffbb2d98406f31c2a5b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -104,6 +107,18 @@ cookieconsent.run({
 
 
 <link rel="stylesheet" href="../../styles.css">
+<meta property="og:title" content="Some thoughts on agentic AI in pharmacometrics – Marian Klose">
+<meta property="og:description" content="Ten personal thoughts on where agentic AI is heading in our field">
+<meta property="og:image" content="https://marian-klose.com/posts/thoughts_agentic_ai_pharmacometrics/preview.png">
+<meta property="og:site_name" content="Marian Klose">
+<meta property="og:image:height" content="1013">
+<meta property="og:image:width" content="1800">
+<meta name="twitter:title" content="Some thoughts on agentic AI in pharmacometrics – Marian Klose">
+<meta name="twitter:description" content="Ten personal thoughts on where agentic AI is heading in our field">
+<meta name="twitter:image" content="https://marian-klose.com/posts/thoughts_agentic_ai_pharmacometrics/preview.png">
+<meta name="twitter:image-height" content="1013">
+<meta name="twitter:image-width" content="1800">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -151,7 +166,7 @@ cookieconsent.run({
       <h1 class="title">Some thoughts on agentic AI in pharmacometrics</h1>
                   <div>
         <div class="description">
-          Ten personal thoughts on where agentic AI is taking our field, and where I am unsure.
+          Ten personal thoughts on where agentic AI is heading in our field
         </div>
       </div>
                           <div class="quarto-categories">
@@ -195,12 +210,12 @@ cookieconsent.run({
   <li><a href="#before-we-start" id="toc-before-we-start" class="nav-link active" data-scroll-target="#before-we-start">Before we start</a></li>
   <li><a href="#thought-1-capability-is-no-longer-the-question" id="toc-thought-1-capability-is-no-longer-the-question" class="nav-link" data-scroll-target="#thought-1-capability-is-no-longer-the-question">Thought 1: Capability is no longer the question</a></li>
   <li><a href="#thought-2-adoption-in-pharmacometrics-is-rising-quickly" id="toc-thought-2-adoption-in-pharmacometrics-is-rising-quickly" class="nav-link" data-scroll-target="#thought-2-adoption-in-pharmacometrics-is-rising-quickly">Thought 2: Adoption in pharmacometrics is rising quickly</a></li>
-  <li><a href="#thought-3-trust-remains-the-problem-and-rightly-so" id="toc-thought-3-trust-remains-the-problem-and-rightly-so" class="nav-link" data-scroll-target="#thought-3-trust-remains-the-problem-and-rightly-so">Thought 3: Trust remains the problem, and rightly so</a></li>
-  <li><a href="#thought-4-we-need-pmx-specific-benchmarks-to-establish-trust" id="toc-thought-4-we-need-pmx-specific-benchmarks-to-establish-trust" class="nav-link" data-scroll-target="#thought-4-we-need-pmx-specific-benchmarks-to-establish-trust">Thought 4: We need PMx-specific benchmarks to establish trust</a></li>
-  <li><a href="#thought-5-the-human-stays-in-the-loop-and-in-the-lead" id="toc-thought-5-the-human-stays-in-the-loop-and-in-the-lead" class="nav-link" data-scroll-target="#thought-5-the-human-stays-in-the-loop-and-in-the-lead">Thought 5: The human stays in the loop and in the lead</a></li>
+  <li><a href="#thought-3-trust-remains-the-problem" id="toc-thought-3-trust-remains-the-problem" class="nav-link" data-scroll-target="#thought-3-trust-remains-the-problem">Thought 3: Trust remains the problem</a></li>
+  <li><a href="#thought-4-we-need-pmx-specific-benchmarks" id="toc-thought-4-we-need-pmx-specific-benchmarks" class="nav-link" data-scroll-target="#thought-4-we-need-pmx-specific-benchmarks">Thought 4: We need PMx-specific benchmarks</a></li>
+  <li><a href="#thought-5-the-human-stays-in-the-lead" id="toc-thought-5-the-human-stays-in-the-lead" class="nav-link" data-scroll-target="#thought-5-the-human-stays-in-the-lead">Thought 5: The human stays in the lead</a></li>
   <li><a href="#thought-6-review-is-the-new-bottleneck" id="toc-thought-6-review-is-the-new-bottleneck" class="nav-link" data-scroll-target="#thought-6-review-is-the-new-bottleneck">Thought 6: Review is the new bottleneck</a></li>
-  <li><a href="#thought-7-the-edge-goes-to-those-who-find-the-balance" id="toc-thought-7-the-edge-goes-to-those-who-find-the-balance" class="nav-link" data-scroll-target="#thought-7-the-edge-goes-to-those-who-find-the-balance">Thought 7: The edge goes to those who find the balance</a></li>
-  <li><a href="#thought-8-more-or-fewer-pharmacometricians-i-honestly-dont-know" id="toc-thought-8-more-or-fewer-pharmacometricians-i-honestly-dont-know" class="nav-link" data-scroll-target="#thought-8-more-or-fewer-pharmacometricians-i-honestly-dont-know">Thought 8: More or fewer pharmacometricians? I honestly don’t know</a></li>
+  <li><a href="#thought-7-the-edge-goes-to-those-who-find-the-right-balance" id="toc-thought-7-the-edge-goes-to-those-who-find-the-right-balance" class="nav-link" data-scroll-target="#thought-7-the-edge-goes-to-those-who-find-the-right-balance">Thought 7: The edge goes to those who find the right balance</a></li>
+  <li><a href="#thought-8-more-or-fewer-pharmacometricians" id="toc-thought-8-more-or-fewer-pharmacometricians" class="nav-link" data-scroll-target="#thought-8-more-or-fewer-pharmacometricians">Thought 8: More or fewer pharmacometricians?</a></li>
   <li><a href="#thought-9-from-writing-code-to-orchestration-and-supervision" id="toc-thought-9-from-writing-code-to-orchestration-and-supervision" class="nav-link" data-scroll-target="#thought-9-from-writing-code-to-orchestration-and-supervision">Thought 9: From writing code to orchestration and supervision</a></li>
   <li><a href="#thought-10-we-need-new-ways-of-teaching-the-next-generation" id="toc-thought-10-we-need-new-ways-of-teaching-the-next-generation" class="nav-link" data-scroll-target="#thought-10-we-need-new-ways-of-teaching-the-next-generation">Thought 10: We need new ways of teaching the next generation</a></li>
   <li><a href="#closing" id="toc-closing" class="nav-link" data-scroll-target="#closing">Closing</a></li>
@@ -214,10 +229,69 @@ cookieconsent.run({
 
 
 
+<style>
+#TOC > ul.collapse { display: block; }
+.callout.course-box { border: 1px solid #dfe3e8 !important; border-radius: 12px; background: #f5f6f8; box-shadow: none; overflow: hidden; }
+.callout.course-box .callout-header { background: transparent !important; border: 0 !important; padding: .55rem 1.1rem; }
+.callout.course-box .callout-title-container { font-weight: 700; color: #1d2433; }
+.callout.course-box .pts { font-weight: 500; font-size: .82em; color: #6b7280; margin-left: .55em; }
+.callout.course-box .callout-body-container { padding: .2rem 1.1rem .4rem; }
+.callout.course-box ul { padding-left: 1.2rem; margin-bottom: .4rem; }
+.callout.course-box li { margin-bottom: .45rem; }
+.callout.course-box li::marker { color: #2780e3; }
+.slide-strip p { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 12px; margin: 0; }
+.slide-strip a { flex: 0 0 auto; scroll-snap-align: start; }
+.slide-strip img { height: 320px; width: auto !important; max-width: none !important; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
+</style>
+<div class="course-box callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Summary <span class="pts">10 points</span>
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Capability</strong> should no longer be the question. If agentic AI can prove the Riemann hypothesis, a standard pharmacometric analysis should not be out of reach.</li>
+<li><strong>Adoption</strong> in pharmacometrics is rising quickly. It will likely start with quick, clearly defined tasks, and it needs a risk-based approach.</li>
+<li><strong>Trust</strong> remains the problem. Our output has to meet at least the standard of human work, and unchecked AI slop can destroy trust very quickly.</li>
+<li>We need <strong>PMx-specific benchmarks</strong> that show which setup leads to reliable results, much like the track record of an experienced colleague.</li>
+<li>The <strong>human stays in the lead</strong>. Accountability and steering stay human, which leaves a tension between automation and understanding.</li>
+<li><strong>Review is the new bottleneck</strong>. One idea: use skills to force agents into concise Quarto files with code, results and decisions in one place.</li>
+<li>The <strong>edge goes to those who find the right balance</strong> between automation and understanding. More LLM integration alone can even do harm.</li>
+<li><strong>More or fewer pharmacometricians?</strong> There are arguments for both, but the job market will likely change.</li>
+<li>Our job shifts <strong>from writing code to orchestration and supervision</strong>, which I personally find a bit sad.</li>
+<li>We need <strong>new ways of teaching the next generation</strong>. The mental model and critical thinking matter more than ever, and the talent pipeline is at risk.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="course-box callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Slides <span class="pts">12 pages</span>
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Swipe or scroll through the slides, or click one to open the full view. You can also <a href="thoughts_agentic_ai_pmx_slides.pdf">download them as a PDF</a>.</p>
+<div class="slide-strip">
+<p><a href="slides/slide-01.png" class="lightbox" data-gallery="slides"><img src="slides/slide-01.png" class="img-fluid" alt="Slide 1: Some thoughts on agentic AI in pharmacometrics"></a> <a href="slides/slide-02.png" class="lightbox" data-gallery="slides"><img src="slides/slide-02.png" class="img-fluid" alt="Slide 2: Thought 1, capability is no longer the question"></a> <a href="slides/slide-03.png" class="lightbox" data-gallery="slides"><img src="slides/slide-03.png" class="img-fluid" alt="Slide 3: Thought 2, adoption in pharmacometrics is rising quickly"></a> <a href="slides/slide-04.png" class="lightbox" data-gallery="slides"><img src="slides/slide-04.png" class="img-fluid" alt="Slide 4: Thought 3, trust remains the problem"></a> <a href="slides/slide-05.png" class="lightbox" data-gallery="slides"><img src="slides/slide-05.png" class="img-fluid" alt="Slide 5: Thought 4, we need PMx-specific benchmarks"></a> <a href="slides/slide-06.png" class="lightbox" data-gallery="slides"><img src="slides/slide-06.png" class="img-fluid" alt="Slide 6: Thought 5, the human stays in the lead"></a> <a href="slides/slide-07.png" class="lightbox" data-gallery="slides"><img src="slides/slide-07.png" class="img-fluid" alt="Slide 7: Thought 6, review is the new bottleneck"></a> <a href="slides/slide-08.png" class="lightbox" data-gallery="slides"><img src="slides/slide-08.png" class="img-fluid" alt="Slide 8: Thought 7, the edge goes to those who find the right balance"></a> <a href="slides/slide-09.png" class="lightbox" data-gallery="slides"><img src="slides/slide-09.png" class="img-fluid" alt="Slide 9: Thought 8, more or fewer pharmacometricians?"></a> <a href="slides/slide-10.png" class="lightbox" data-gallery="slides"><img src="slides/slide-10.png" class="img-fluid" alt="Slide 10: Thought 9, from writing code and reports to orchestration and supervision"></a> <a href="slides/slide-11.png" class="lightbox" data-gallery="slides"><img src="slides/slide-11.png" class="img-fluid" alt="Slide 11: Thought 10, we need new ways of teaching the next generation"></a> <a href="slides/slide-12.png" class="lightbox" data-gallery="slides"><img src="slides/slide-12.png" class="img-fluid" alt="Slide 12: Closing"></a></p>
+</div>
+</div>
+</div>
+</div>
 <section id="before-we-start" class="level2">
 <h2 class="anchored" data-anchor-id="before-we-start">Before we start</h2>
-<p>These are my personal thoughts on agentic AI in pharmacometrics. They are not a review and not a forecast. I just want to share how I currently think about it, in an order where each thought leads to the next. Things are moving very quickly, so some of this is surely wrong, and where I’m unsure, I say so. These are also my own views, not those of any group or organisation I work with.</p>
-<p>If you want my position in one line: between doomsday fantasies and uncritical hype, there is a useful and powerful tool that will stay.</p>
+<p>This is a collection of my personal thoughts on agentic AI in pharmacometrics. Things are moving very quickly, and reliable forecasts can’t be made. Some of this will likely turn out to be wrong, but I still see value in sharing my opinion. Between doomsday fantasies and uncritical hype, I think LLMs are a useful and powerful tool that will stay.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="AI in this post">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -228,85 +302,109 @@ cookieconsent.run({
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>You rightfully expect some AI usage in a post on agentic AI. But AI usage does not mean you need to create slop. Of course, you can type “please write me a blog post on agentic AI in pharmacometrics” and get sloppy content without any personal thoughts.</p>
-<p>This post was done differently. Over several days, I simply spoke my thoughts into a Claude Code session on my phone, jumping back and forth like in a brainstorming session with a colleague. Then I decided on ten thoughts and asked Claude Code (Fable 5.2) to group my raw words into bullet points, staying as close as possible to what I said. I corrected them, had them turned into prose, and revised the result. While I’m finishing my thesis, this is how a post like this could happen at all.</p>
+<p>You rightfully expect some AI usage in a post on agentic AI. But AI usage does not mean you need to create slop. Of course, you can type “please write me a blog post on agentic AI in pharmacometrics” and get sloppy content without any personal thoughts. But you don’t have to.</p>
+<p>This post was done as follows:</p>
+<ol type="1">
+<li>Over several days, I spoke my thoughts into a Claude Code session on my phone, jumping back and forth like in a brainstorming session with a colleague.</li>
+<li>I decided on ten thoughts and asked Claude Code (Fable 5.2) to group my raw words into bullet points, staying as close as possible to what I said.</li>
+<li>I corrected the bullet points, had them turned into prose, and revised the result.</li>
+</ol>
+<p>The thoughts are mine, but LLMs corrected my grammar and put them into a readable format.</p>
 </div>
 </div>
 </section>
 <section id="thought-1-capability-is-no-longer-the-question" class="level2">
 <h2 class="anchored" data-anchor-id="thought-1-capability-is-no-longer-the-question">Thought 1: Capability is no longer the question</h2>
-<p>I think agentic AI can perform an end-to-end pharmacometrics workflow. For me, capability is no longer the question. Take the Riemann hypothesis, one of the holy grails of math: in November 2026, a proof was found with agentic AI and verified in Lean. If these systems are capable of this, they are likely capable of other things.</p>
-<p>Of course the two are not completely comparable, but they share more than you might think. Math is a rule-based system, and Lean is the code that gives a quick verification. Pharmacometrics is heavily code-based, everything happens in silico, and we have our rules too: how to select a model, what looks good or bad in a goodness-of-fit plot, what is better than what. Our rules are not as clear and logic-driven as in math, but I think they are close enough. So why on earth should a much smaller problem that shares so many of these properties be out of reach, when a much harder one was solved?</p>
-<p>I would add two conditions: a human in the lead, and a proper setup that breaks the written and unwritten rules of pharmacometrics down into clear criteria. There is also one big difference between math and pharmacometrics, which I come back to in Thought 6. But if the capability is there, the next question is whether our field is actually picking it up.</p>
+<p>I think agentic AI can soon perform an end-to-end pharmacometrics workflow, and capability should no longer be the question. Take the recent proof of the Riemann hypothesis, one of the holy grails of math (or other Millennium Prize Problems). At the end of 2026, several such proofs were found with agentic AI and verified in Lean. For me, it’s hard to come to any other conclusion than this: if these systems can solve such conceptually challenging problems, they are likely capable of other things.</p>
+<p>Of course, proving mathematical problems and pharmacometric analyses are not completely comparable, but I think they share more than you might think. Math is a strictly rule-based system, and Lean is code that gives a quick verification. Pharmacometrics is also heavily code-based (everything happens in silico, in R, NONMEM and the like), and we have our domain-specific rules too: how to select a model, what defines a “good” or “bad” goodness-of-fit plot, how to typically perform a simulation, and so on. Our rules are not as clear and logic-driven as in math, but I think they are close enough. So why exactly should a much smaller and conceptually less challenging problem (a standard pharmacometric analysis) that shares so many of these properties be completely out of reach, when a much harder one was solved that even the greatest minds on earth did not think possible this soon?<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p>A human has to stay in the lead, of course, and we also need a proper setup that breaks the written (and also unwritten) rules of pharmacometrics down into clear criteria. That might actually be challenging, given that modelling also involves a lot of gut feeling, which is why it is sometimes called the art of modelling.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p>But if the capability is there, is our field also picking it up?</p>
 </section>
 <section id="thought-2-adoption-in-pharmacometrics-is-rising-quickly" class="level2">
 <h2 class="anchored" data-anchor-id="thought-2-adoption-in-pharmacometrics-is-rising-quickly">Thought 2: Adoption in pharmacometrics is rising quickly</h2>
-<p>I think it is. We see quick adoption and rapid exploration right now. Everybody is having a look at it, and most have realised that this is a technology of the future that they need to invest in and adapt to. You can see it in our community: by my count, the number of LLM abstracts at PAGE and ACoP is rising from year to year, and within a few months 166 members joined our ISoP agentic workflows working group. Agentic AI will more and more infiltrate pharmacometrics and change the way we work.</p>
-<p>I expect it to start where the work is quick and clearly defined: exploratory analyses in research and early development, and standard work packages such as an NCA, a base popPK model or a simple biomarker model. For these, the workflow is rule-based and known beforehand, so a strong level of automation is possible. Clinical development in a regulated environment will take longer, for the obvious reasons, and so will the more complicated analyses, where domain knowledge is also limited.</p>
-<p>A risk-based approach that Metrum Research Group presented at a PAGE 2026 workshop resonated with me here. You classify each task by its risk, by how easily the output can be checked, and by its impact, and that drives how much you automate and how much review you still invest. To me this seems a very reasonable approach. But adoption is not the same as trust, and trust is where it gets difficult.</p>
+<p>We see quick adoption and rapid exploration of LLMs in pharmacometrics right now. I guess everybody is having a look at it, and most have realised that this technology is here to stay and that they need to invest in it and adapt. The number of LLM abstracts at PAGE and ACoP is rising from year to year, and within a few months, more than 160 members joined our <a href="https://github.com/AIML-SIG/Agentic-workflows">ISoP agentic workflows working group</a>. So I’m pretty sure that agentic AI will more and more infiltrate pharmacometrics and change the way we work quite drastically.</p>
+<p>I expect it to start where the work is quick and clearly defined. This could be exploratory analyses in research and early development, where being 90 or 95 % correct may be enough, or standard work packages such as an NCA, a base popPK model or a simple biomarker model. For these, the workflow is rule-based and known beforehand, so a stronger level of automation is possible (provided that a human still owns the key parts of the analysis). Clinical development in a regulated environment will take longer, for the obvious reasons, and so will the more complicated analyses, where domain knowledge is also limited. Adoption surely needs a risk-based approach, because the more we automate, the more trust we put into the system that performs the analysis.</p>
+<p>But can we really trust these systems?</p>
 </section>
-<section id="thought-3-trust-remains-the-problem-and-rightly-so" class="level2">
-<h2 class="anchored" data-anchor-id="thought-3-trust-remains-the-problem-and-rightly-so">Thought 3: Trust remains the problem, and rightly so</h2>
-<p>Pharmacometrics has special needs. We talk about patient efficacy and safety, we inform high-stakes decisions that involve a lot of money, and we work with protected data and intellectual property. So the output has to be right: verified to at least the standard we hold human work to, without unverified content, hallucinations or mistakes. We operate in a conservative environment where being correct is not debatable, and I think that is right. I’m not alone with this: in a small lunch poll of the ISoP AI/ML group at ACoP 2026, trust and validation was the top worry.</p>
-<p>What worries me most is AI slop. If you hand a bunch of unchecked AI output, with errors and hallucinations, to a client, to stakeholders or to regulatory bodies, trust can be lost very quickly, because everything sounds very convincing. The trust of the regulators in particular could be really affected. This simply cannot happen, and those who are responsible have to set up guardrails so that nothing unchecked is released anywhere. In the end it stays as it is today: proper analysis code has to be there, and a human has to own the decision. That leaves the question of how trust in agentic output can be established in the first place.</p>
+<section id="thought-3-trust-remains-the-problem" class="level2">
+<h2 class="anchored" data-anchor-id="thought-3-trust-remains-the-problem">Thought 3: Trust remains the problem</h2>
+<p>Any agentic system in pharmacometrics has to meet the specific needs of our domain. Our analyses potentially affect patient efficacy and safety, we inform high-stakes decisions that involve a lot of money, and we work with protected data and intellectual property. The output has to be verified to at least the standard we hold human work to, without unverified content, hallucinations or mistakes, and in many cases we expect a result that is 100 % correct, or close to it. We operate in a conservative environment where being correct is not debatable, and I think this makes sense. My view is backed up by a small lunch poll of the ISoP AI/ML group at ACoP 2026, where trust and validation was the top worry of the participants when it came to AI in their work.</p>
+<p>And AI slop is real. If you hand a bunch of unchecked AI output, with errors and hallucinations, to a client, to stakeholders or to regulatory bodies, you can lose trust very quickly. Because everything sounds very convincing, mistakes are easy to miss, and the trust of regulators and clients could be really affected. Most of us will agree that this simply cannot happen, and those who are responsible have to set up guardrails and a proper system so that nothing unchecked or not understood is released anywhere. So the way we release results stays as it is today. We need proper analysis code, and always a human who owns the decision and understands the analysis.</p>
+<p>But how can we establish trust in agentic output in the first place?</p>
 </section>
-<section id="thought-4-we-need-pmx-specific-benchmarks-to-establish-trust" class="level2">
-<h2 class="anchored" data-anchor-id="thought-4-we-need-pmx-specific-benchmarks-to-establish-trust">Thought 4: We need PMx-specific benchmarks to establish trust</h2>
-<p>So far, a lot of this is gut feeling: our own experience, maybe even with outdated models. What we need to know is exactly which setup leads to reliable results. That is why I think we need benchmarks that are specific to pharmacometrics. They should reflect actual real-world problems as well as possible, with the data and the messy, heterogeneous documents that come with them, and they have to be reproducible. Only then can we assess which combination of model, harness, skills, MCP servers and so on really provides a reliable way of automating a task.</p>
-<p>I think this is a key to trust. With such benchmarks we have proof that a type of analysis can be conducted with an agentic workflow, and that gives us the ease to know that we can actually hand it over. This is one of the things we work on in the ISoP agentic workflows working group, where I contribute, and I hope our group can provide proper benchmarks soon.</p>
-<p>An analogy helps me here. What makes you trust the work of an experienced colleague? As a team lead you probably can’t check every line of code of an analysis yourself, and still you send the output to a stakeholder or the client. You do it because you know the person: they have provided good output and reliable analyses before, and they have a proven record. I think it is similar for agentic AI: we need to prove it in defined environments, and doing that repeatedly can establish trust. There is one difference, though. A colleague is accountable for their work, and an agent is not, so even with good benchmarks, someone has to own the result.</p>
+<section id="thought-4-we-need-pmx-specific-benchmarks" class="level2">
+<h2 class="anchored" data-anchor-id="thought-4-we-need-pmx-specific-benchmarks">Thought 4: We need PMx-specific benchmarks</h2>
+<p>So far, many assessments of what agentic AI can do in PMx are rather gut feeling. They are based on our own experience, maybe even from one or two years ago with outdated models, or with poor prompts and poor harnesses. These can make a huge difference to what you achieve in the end (e.g., whether you use a chatbot in the browser window or a full coding agent with access to your system, such as Claude Code or OpenAI’s Codex). What we need to know is exactly which setup leads to reliable results in PMx. That is why I think we need benchmarks that are specific to pharmacometrics. They should reflect actual real-world problems as well as possible, with the data and the messy, heterogeneous documents that come with them, and they have to be reproducible. Only then can we assess which combination of model, harness, skills, MCP servers etc. really provides a reliable way of automating a task.</p>
+<p>I think having these benchmarks is a key to trust. We would generate evidence and proof that a type of analysis can be conducted reliably with an agentic workflow. This gives us the ability to know what we can hand over, and what has to stay in an expert’s hands for now. This is actually one of the things we work on in the <a href="https://github.com/AIML-SIG/Agentic-workflows">ISoP agentic workflows working group</a>, and I hope our group can provide proper benchmarks soon.</p>
+<p>I think it helps to think about what would make you trust the work of an experienced colleague. As a team lead, you probably can’t check every line of code of an analysis yourself, and still you need to send the output to a stakeholder or the client. I assume you do it because you know the person. They have provided good output and reliable analyses in the years you have known them, so they have a proven record. Something similar is needed for agentic AI. We first need to prove it in defined environments, and doing that repeatedly will establish trust in the end.</p>
+<p>So even with good benchmarks, what is the role of the human after all?</p>
 </section>
-<section id="thought-5-the-human-stays-in-the-loop-and-in-the-lead" class="level2">
-<h2 class="anchored" data-anchor-id="thought-5-the-human-stays-in-the-loop-and-in-the-lead">Thought 5: The human stays in the loop and in the lead</h2>
-<p>In the long run we will have agentic workflows, because the capability is there. But owning the decision and the analysis, and making sure it is verified, will remain an important part of our work, so for now we still need humans in the loop and in the lead. What stays human, in my view, is accountability, especially in our field; the trust of clients and stakeholders that the analysis is performed according to the state of the art; and steering the overall direction, which means converting what stakeholders need into instructions for the agent and pointing it the right way.</p>
-<p>Maybe Riemann shows this too. The proof was done with agentic AI, probably to 99 %. But I would guess that the steering by a human who was very deep in the problem made a huge difference, even though probably no human has read the whole proof.</p>
-<p>This creates a tension between agentic automation and understanding. The more we automate, the less we understand of what was done. Yet owning a decision means understanding it. And if a human has to own the output, the output has to be reviewable.</p>
+<section id="thought-5-the-human-stays-in-the-lead" class="level2">
+<h2 class="anchored" data-anchor-id="thought-5-the-human-stays-in-the-lead">Thought 5: The human stays in the lead</h2>
+<p>In the long run, we will have agentic workflows, because the capability is there. But owning the decision and the analysis, and making sure it is verified, will remain an important part of our work. So for now, we still need humans in the lead (and in the loop). I also think that an expert who steers the agentic system in the right direction can make it much, much more powerful. Even if the base capability is there, someone who sees the bigger picture, understands what needs to be done and gives the right instructions at the right time can make a huge difference. So the human should stay in the lead, and that human needs expert knowledge. As I said before, accountability, especially in our field, stays human, and so does steering the overall direction. Steering means converting what stakeholders need into instructions for the agent, and pointing it the right way based on expert knowledge.</p>
+<p>Maybe Riemann shows this too. The proof was done with agentic AI, probably to 99 %. But I would guess that the steering by a human who was very deep in the problem made a huge difference, even though probably no human has read the whole proof. This is just my naive way of thinking about how this proof came about (I have no idea about the details, of course).</p>
+<p>Overall, there is definitely a tension between agentic automation and understanding. The more we automate, the less we understand of what was done. Yet owning a decision means understanding it. The modern dilemma.</p>
+<p>So if a human has to own the output and the decision, how do we make agentic output reviewable?</p>
 </section>
 <section id="thought-6-review-is-the-new-bottleneck" class="level2">
 <h2 class="anchored" data-anchor-id="thought-6-review-is-the-new-bottleneck">Thought 6: Review is the new bottleneck</h2>
-<p>Making agent output reviewable is quite challenging, and this is the biggest difference to Riemann: math had Lean as a checker, while pharmacometrics has no formal checker, and results that run and look plausible can still be wrong. It’s also very tough to understand code that you have not written. The more autonomy we give the agents, the less we write ourselves, the less we are in the loop, and the harder it gets to understand what the agent was doing. Reviewing 10,000 changed lines of code afterwards is simply not possible, and just reading the transcript and seeing which tools were called is not enough.</p>
-<p>I don’t have the solution, but here is one idea. Let the agent do larger pieces of work autonomously, but force it into a Quarto-based format where documentation, code and results sit in one file. The text is concise and technical and describes what has been done. The code and the intermediate outputs stay there to check, and each file ends with the decision that was taken. Every number comes from a script, never from the AI itself. And if we re-run the files in order, in a controlled environment with the input data, we get exactly the same results.</p>
-<p>One thing is still open for me. If the agent runs for hours, we might want to do an early step differently when we review it afterwards, and that would affect a lot of things downstream. I still think it’s better to let it run autonomously than to get a pop-up question every time it is unsure. Whether we like it or not, I think our job shifts from writing code and analyses to reviewing agentic AI output, and whoever finds a good way to do that has an advantage.</p>
+<p>Making agentic output reviewable is quite challenging, since results that run and look plausible can still be utterly wrong. It’s also very tough to understand code that you have not written. The more autonomy we give the agents, the less we write ourselves, the less we are in the loop, and the harder it gets to understand what the agent was doing. Reviewing 10,000 changed lines of code afterwards is simply not possible (at least for me), and just reading the transcript and seeing which tools were called is not enough for a thorough understanding.</p>
+<p>I don’t have the solution, but we could let the agent do larger pieces of work autonomously, and use skills to force it into a Quarto-based format where documentation, code and results sit in one file, with each file ending in the decision that was taken. Via skills, we can also enforce that the text is concise and describes what has been done in easy-to-understand terms, without the flood of prose you sometimes receive from LLMs. And we can instruct the LLM to stick close to our own style of coding. For example, I never really got familiar with the apply family of functions (<code>lapply()</code>, <code>sapply()</code> and co.), and when I see such code, I still don’t. I prefer the tidyverse equivalents, but if you don’t tell the LLM, it will never know.</p>
+<p>Of course, every number has to come from a script and never from the AI itself (remember, it’s a stochastic model). And if we re-run the files in order, in a controlled environment with the input data, we get exactly the same results. Easy-to-understand language, code that is close to what you would have written yourself, concise output, and code, documentation and results in one file might pave the way to agentic output that we can actually review. I haven’t really tested this yet, but I will give it a shot soon.</p>
+<p>One thing is still open for me. If the agent runs for hours, we might want to do an early step differently when we review it afterwards, and that would affect a lot of things downstream. I still think it’s better to let it run autonomously than to get a pop-up question every time it is unsure. Whether we like it or not, I think our job shifts from writing code and analyses to reviewing agentic AI output.</p>
+<p>But what does this mean for the job market?</p>
 </section>
-<section id="thought-7-the-edge-goes-to-those-who-find-the-balance" class="level2">
-<h2 class="anchored" data-anchor-id="thought-7-the-edge-goes-to-those-who-find-the-balance">Thought 7: The edge goes to those who find the balance</h2>
-<p>I think the way agentic AI is implemented will be a huge driver of value. CROs and companies that find a good way to use the power of LLMs, and that also know when a human expert needs to be consulted or in the loop, will have a strong competitive edge. Prices for some analyses can go down, and those who automate a lot but still keep a critical eye on it will be ahead. That needs a real investment in the whole setup: skills and sub-agents, MCP servers and validated code, proper benchmarking, and a system that keeps a human in the loop and lets the human review things.</p>
-<p>More LLM integration alone is not an advantage. If clients don’t trust the output any more, or if it produces mistakes and a bunch of AI slop that nobody wants to or can review, it doesn’t help. So finding a good balance between automation and understanding is the key takeaway for me.</p>
-<p>It feels like a race, and a lot is at stake on both sides. Big pharma may want to move more work in-house, and CROs want to keep their edge: the better technical solutions, more expertise, and the capability to deliver. The cards are being shuffled, and pricing, how much is outsourced, and what a CRO offers compared with an in-house team are open questions. Nobody knows yet what the working system looks like; I think everybody is exploring, maybe in different directions. What I keep wondering is what all of this means for us as pharmacometricians.</p>
+<section id="thought-7-the-edge-goes-to-those-who-find-the-right-balance" class="level2">
+<h2 class="anchored" data-anchor-id="thought-7-the-edge-goes-to-those-who-find-the-right-balance">Thought 7: The edge goes to those who find the right balance</h2>
+<p>I think the way agentic AI is implemented will be a huge driver of value. CROs and companies that find a good way to use the power of LLMs will have a strong competitive edge. But they need to know when a human expert needs to be consulted or take the lead, so they need to find the right balance. If they combine strong automation with a reviewable system that enables a critical eye and ensures that the quality of the output is not affected, or is even increased, prices for some types of analyses can come down, which can, of course, change the market. This needs a real investment in the whole setup. Currently, this means proper company- and domain-specific skills and sub-agents, MCP servers with validated code, proper benchmarking that keeps up with the new model releases coming out every week, and a system that keeps the human in the lead and lets the human actually review and understand things.</p>
+<p>Simply having more LLM integration for the sake of it is not an advantage, and can even be a danger. If clients stop trusting the output, or if it produces mistakes and a bunch of AI slop that nobody wants to or can review, it doesn’t help. It rather creates harm. So for me, the key takeaway is that we still need to figure out how to find a good balance between automation and understanding.</p>
+<p>Currently, it feels like a race, and a lot is at stake on both sides. Surely, big pharma wants to move more work in-house, and CROs still want to keep their competitive edge. They often have the better technical solutions, more expertise, and the capability to deliver in a timely manner. With my limited experience, I feel that the cards for pharmacometrics are currently being shuffled, and it is still unclear where the journey is heading, because nobody knows yet what a working system looks like.</p>
+<p>And what does all of this mean for us as pharmacometricians?</p>
 </section>
-<section id="thought-8-more-or-fewer-pharmacometricians-i-honestly-dont-know" class="level2">
-<h2 class="anchored" data-anchor-id="thought-8-more-or-fewer-pharmacometricians-i-honestly-dont-know">Thought 8: More or fewer pharmacometricians? I honestly don’t know</h2>
+<section id="thought-8-more-or-fewer-pharmacometricians" class="level2">
+<h2 class="anchored" data-anchor-id="thought-8-more-or-fewer-pharmacometricians">Thought 8: More or fewer pharmacometricians?</h2>
 <p>It’s unclear to me whether we will need more or fewer pharmacometricians, and I see arguments for both sides. Fewer, because the technical part is more and more given to agentic AI, and more is possible in less time. If a system allows a large degree of automation, with a human in the lead who only looks at the key decisions, fewer people may be needed.</p>
-<p>More, because today we are not at a stage where all decisions are informed by quantitative methods. When analyses get cheaper and quicker, more decisions can be put on a quantitative foundation. Nearly every decision could get a quick, and maybe even more sophisticated, modelling approach. Then we need more people who oversee these systems and stay in the loop or in the lead.</p>
-<p>What I would say with some confidence is that it will give rise to more quantitative approaches. So the job market for pharmacometricians will change, but I’m really unsure in which direction. Whatever the number turns out to be, the job itself changes.</p>
+<p>More, because today we are not at a stage where all decisions are informed by quantitative methods. When analyses get cheaper and quicker, more decisions can be put on a quantitative foundation. Nearly every decision could get a quick, and maybe even more sophisticated, modelling approach. Then we need more people who oversee these systems and stay in the lead.</p>
+<p>What I would say with some confidence is that the LLM revolution will give rise to more quantitative approaches. So the job market for pharmacometricians will likely change, but I’m really unsure in which direction.</p>
+<p>Whatever the number turns out to be, how does the job itself change?</p>
 </section>
 <section id="thought-9-from-writing-code-to-orchestration-and-supervision" class="level2">
 <h2 class="anchored" data-anchor-id="thought-9-from-writing-code-to-orchestration-and-supervision">Thought 9: From writing code to orchestration and supervision</h2>
-<p>The task switches from writing code and writing reports to orchestration and supervision, and the skill set a good pharmacometrician needs is changing rapidly. What becomes important is to judge agentic AI output, to write good prompts and system messages, and to understand the system wrapped around the agent: skills, MCP servers, agents and sub-agents, with their ups and downs. You need to understand when to be careful, and when things can be automated. Everyone becomes a bit of a manager or CEO.</p>
+<p>The task switches from writing code and writing reports to orchestration and supervision, and the skill set a good pharmacometrician needs is changing rapidly. What becomes important is to judge agentic AI output, to write good prompts and system messages, and to understand the system wrapped around the agent. Currently, that would be skills, MCP servers, agents and sub-agents, with their ups and downs (things change too quickly to say what comes next). Everyone becomes a bit of a manager or CEO.</p>
 <p>Before, the technical edge counted. Someone who wrote very good R, NONMEM or Stan code, with good habits, had the edge when applying for a job. Writing analysis code that is understandable and scientifically correct was the bread-and-butter work of a pharmacometrician.</p>
-<p>I think the role as we know it today shifts in one of two directions. The first is implementing and maintaining the agentic system: keeping the skills up to date, doing the benchmarking, making sure the pipeline runs through. This decides whether the pipeline produces reasonable and reviewable results. It is not the same as just prompting something to an LLM; how you define the harness and set up the system makes a big difference for reproducibility, reviewability and capability.</p>
-<p>The second direction is seeing the bigger picture. These people are closer to clinical pharmacology and to the stakeholders, and they do the communication. Maybe it becomes a hybrid between the technical role and a typical clinical pharmacology professional: someone who understands the domain, instructs the agentic pipeline, is in the loop for the important decisions and owns them. The pure role, where the main responsibility is to write proper code and get the analysis done, is strongly affected. I’m not sure it will still exist.</p>
+<p>I think the role as we know it today shifts in one of two directions. The first is implementing and maintaining the agentic system: keeping the skills up to date, doing the benchmarking, making sure the pipeline runs through. This decides whether the pipeline produces reasonable and reviewable results. It is not the same as just prompting something to an LLM. How you define the harness and set up the system makes a big difference for reproducibility, reviewability and capability.</p>
+<p>The second direction is seeing the bigger picture. These people are closer to clinical pharmacology and to the stakeholders, and they do the communication. Maybe it becomes a hybrid between the technical role and a typical clinical pharmacology professional. Someone who understands the domain, instructs the agentic pipeline, is in the lead for the important decisions and owns them. The pure role, where the main responsibility is to write proper code and get the analysis done, is strongly affected. I’m not sure it will still exist.</p>
 <p>My bet is that in a couple of years we will not write any code ourselves any more. Reports will also largely be written by agentic AI. Probably we will simply talk to the computer in natural language, because it is quicker than typing, while the human stays in the lead and instructs what is needed. With a human in the lead, these systems are somewhat superhuman at code, and at figures in particular, so I don’t see us going back to writing line by line. Whether someone will still check every line of code is unclear to me. For now we need that, and we need systems for it. If it is still relevant in the future, I don’t know.</p>
-<p>Personally, I find this a bit sad. It took me many years to write decent R code and nice ggplot figures, and I learned it the hard way. (Now I sound like an old man.) I always felt this was an edge that nobody could just pick up. Now the cards are shuffled and everybody is dealt a new hand. The background still helps, but it doesn’t have the same value as before. I always loved writing code. I loved debugging, and that little excitement when you found the bug; it was part of the game. And if the skills change this much, the way we learn them has to change too.</p>
+<p>Personally, I find this a bit sad. It took me many years to write decent R code and nice ggplot figures, and I learned it the hard way.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> I always felt this was an edge that nobody could easily or quickly pick up. Now the cards are shuffled and everybody is dealt a new hand. The background still helps, but it doesn’t have the same value as before. I always loved writing code. I loved debugging, and that little excitement when you found the bug. It was part of the game. Now it feels like that is gone.</p>
+<p>With the skills changing this much, we also need to think about the next generation.</p>
 </section>
 <section id="thought-10-we-need-new-ways-of-teaching-the-next-generation" class="level2">
 <h2 class="anchored" data-anchor-id="thought-10-we-need-new-ways-of-teaching-the-next-generation">Thought 10: We need new ways of teaching the next generation</h2>
-<p>We need ways to teach this new way of interacting with agentic AI, because it is now simply a reality in pharmacometrics. At the same time, some things keep their value: understanding, especially the mental model of what is going on and what to watch out for, the essentials, and critical thinking, which will be more important than ever. You can only think critically if you have a sense of what is going on. Spotting a hallucination or an error needs a good mental model, and so does steering the agent in the right direction. Without it, there is no human in the lead.</p>
-<p>Here is my worry. It helped me very much to sit in front of NONMEM code without any help and dig deeper, because that was conceptually challenging. Now even a complete beginner can write code for NONMEM, or whatever software, and quickly get output. Really understanding what the system is doing in the background is something different: was the approach the agent took the right one, and is it aligned with the goal of the analysis? Since running code comes so much quicker, people may not understand the concepts any more.</p>
-<p>There is a counter-argument, and I believe it too. You now have a pharmacometric expert that is friendly, very patient and available 24/7. It can visualise everything and explain everything at exactly the level you need. And if we’re honest, nobody really enjoyed going deep into the NONMEM documentation to find one piece of information. If you use it the right way and still want to understand everything, you can get into the field much quicker, and understand concepts faster and maybe better.</p>
-<p>The talent pipeline is the part I have no solution for. We see it in other white-collar jobs as well: lawyers typically learned how things work through the basic tasks in a law firm. If that part is replaced, the way into the field is missing. That is not sustainable, because once the seniors retire we still need a talent pipeline.</p>
+<p>We need ways to teach this new way of interacting with agentic AI, because it is now simply a reality in pharmacometrics. At the same time, some things keep their value. This includes understanding, especially the mental model of what is going on and what to watch out for, the essentials, and critical thinking. I think these will be more important than ever. You can only think critically if you have a sense of what is going on. Spotting a hallucination or an error needs a good mental model, and so does steering the agent in the right direction. Without it, there is no human in the lead.</p>
+<p>Here is my worry. It helped me very much to sit in front of NONMEM code without any help and dig deeper, because that was conceptually challenging. Now even a complete beginner can write code for NONMEM, or whatever software, and quickly get output. Really understanding what the system is doing in the background is something different. Was the approach the agent took the right one? Is it aligned with the goal of the analysis? Since running code comes so much quicker, people may not understand the concepts any more.</p>
+<p>However, there is a counter-argument, and I believe it too. You now have a pharmacometric expert that is friendly, very patient and available 24/7. It’s called an LLM. It can visualise everything and explain everything at exactly the level you need. And if we’re honest, nobody really enjoyed going deep into the NONMEM documentation to find one piece of information. If you use it the right way and still want to understand everything, you can get into the field much quicker, and understand concepts faster and maybe better. So maybe the next generation teaches itself?</p>
+<p>The talent pipeline is a problem. We see it in other white-collar jobs as well. For example, lawyers typically learned how things work through the basic tasks in a law firm. If that part is replaced, the way into the field is missing. That is not sustainable, because once the seniors retire we still need a talent pipeline.</p>
 <p>Let me end with a play of thoughts. At which point do we stop understanding each and every line of code, and trust the agent to convert our ideas into a proper analysis? It might arrive at a point where people don’t need to learn code any more and only need to instruct the agent. In pharmacometrics this would take much longer than in other fields. It’s not a strong take and I’m not sure, but it might go in this direction.</p>
 </section>
 <section id="closing" class="level2">
 <h2 class="anchored" data-anchor-id="closing">Closing</h2>
 <p>Based on the current trends and the proven capabilities, the overall direction seems quite clear to me. This will be a disruption for our field, and it will change the way we work. Stronger adoption and automation of end-to-end pharmacometric analyses is a matter of time. The details will surely change, and things are evolving so quickly that it is hard to be precise. These were my thoughts, and I’m happy to be corrected.</p>
-<p>A few words on where I come from. ChatGPT was introduced at the end of November 2022, and already in 2023 I worked with LLMs for my own start-up, Relaxed ins Stex. That was not agentic AI: I called LLMs repeatedly through the API, thought a lot about prompt engineering, and built content-generating pipelines that ran in production. The next step is now the agentic AI revolution, and that is why I contribute to the ISoP agentic workflows working group. I think a lot, for my start-up and for pharmacometrics, about how agentic AI can be applied in a meaningful and responsible manner.</p>
-<p>Just pushing the integration forward is not the goal. The goal is to find solutions that meet the needs and the specialities of our domain. In 2027 I will continue with this: supporting companies and CROs in implementing meaningful and reasonable agentic AI in their systems. I’m looking forward to a first role outside of academia where I can contribute.</p>
+<p>A few words on where I come from. ChatGPT was introduced at the end of November 2022, and already in 2023 I worked with LLMs for my own start-up, <a href="https://relaxed-ins-stex.de/">Relaxed ins Stex</a>, which is essentially an exam preparation platform for pharmacy students in Germany. That was not agentic AI. Back then, I called LLMs repeatedly through the API, learned a lot about prompt engineering, and built content-generating pipelines that ran in production and had to be correct. That’s why I now follow the agentic AI revolution closely, and that’s also why I contribute to the <a href="https://github.com/AIML-SIG/Agentic-workflows">ISoP agentic workflows working group</a>. I think a lot, for my start-up and for my work in pharmacometrics, about how agentic AI can be applied in a meaningful and responsible manner.</p>
+<p>The overall goal is to find solutions that meet the needs and specialities of our domain, while also making use of the power of automation. After handing in my thesis in early 2027, I plan to continue with this. I want to support companies or CROs in implementing meaningful and reasonable agentic AI in their systems. I think my solid understanding of pharmacometrics, paired with hands-on experience with agentic AI, can be of value there. I’m looking forward to a first role outside of academia where I can contribute.</p>
+<p>Thank you.</p>
 
 
 </section>
 
-</main> <!-- /main -->
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>About a month before the Riemann proof was announced, Terence Tao (Fields Medalist) said in a Numberphile interview that current AI is not enough for the Riemann hypothesis, and that progress might come from “some combination of humans and AIs in 2050 or something” (<a href="https://officechai.com/ai/terence-tao-had-a-month-ago-that-ai-could-solve-riemann-hypothesis-only-by-2050/">as reported by OfficeChai</a>).<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Peter L. Bonate, <em>Pharmacokinetic-Pharmacodynamic Modeling and Simulation</em>, 2nd edition (Springer, 2011), Chapter 1: “The Art of Modeling”.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Now I sound like an old man.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -380,7 +478,7 @@ cookieconsent.run({
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/marian-klose\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -750,6 +848,38 @@ cookieconsent.run({
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
