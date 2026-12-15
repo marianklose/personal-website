@@ -67,7 +67,7 @@ Swipe or scroll through the slides, or click one to open the full view. You can 
 This is a collection of my personal thoughts on agentic AI in pharmacometrics. Things are moving very quickly, and reliable forecasts can't be made. However, I think LLMs are a useful and powerful tool that will stay, and some implications of their deeper integration into our domain can already be anticipated.
 
 ::: {.callout-note title="AI in this post"}
-You rightfully expect some AI usage in a post on agentic AI. But AI usage does not mean you need to create slop. Of course, you can simply prompt "please write me a blog post on agentic AI in pharmacometrics" and get sloppy content that do not contain any personal thoughts. But you don't have to.
+You rightfully expect some AI usage in a post on agentic AI. But AI usage does not mean you need to create slop. Of course, you can simply prompt "please write me a blog post on agentic AI in pharmacometrics" and get sloppy content that does not contain any personal thoughts. But you don't have to.
 
 This post was done as follows:
 
@@ -75,7 +75,7 @@ This post was done as follows:
 2. I decided on ten thoughts and asked Claude Code (Fable 5.2) to group my raw words into bullet points, staying as close as possible to what I said.
 3. I corrected the bullet points, had them turned into prose, and revised the result.
 
-In Summary: The thoughts are mine, but LLMs corrected my grammar and put them into a readable format. 
+In summary, the thoughts are mine, but LLMs corrected my grammar and put them into a readable format. 
 :::
 
 ## Thought 1: Capability is no longer the question
@@ -94,7 +94,7 @@ Okay. But if the capability is there, is our field also picking it up?
 
 ## Thought 2: Adoption in pharmacometrics is rising quickly
 
-We see quick adoption and rapid exploration of LLMs in pharmacometrics right now (at least according to the number of lunchtime conversations about LLM that take place). I guess everybody is having a look at it, and most have realised that this technology is here to stay and that they need to invest in it and adapt. The number of LLM abstracts at PAGE and ACoP is rising from year to year, and within a few months, more than 160 members joined our [ISoP agentic workflows working group](https://github.com/AIML-SIG/Agentic-workflows). So I'm pretty sure that agentic AI will more and more infiltrate pharmacometrics and change the way we work quite drastically.
+We see quick adoption and rapid exploration of LLMs in pharmacometrics right now (at least according to the number of lunchtime conversations about LLMs that take place). I guess everybody is having a look at it, and most have realised that this technology is here to stay and that they need to invest in it and adapt. The number of LLM abstracts at PAGE and ACoP is rising from year to year, and within a few months, more than 160 members joined our [ISoP agentic workflows working group](https://github.com/AIML-SIG/Agentic-workflows). So I'm pretty sure that agentic AI will more and more infiltrate pharmacometrics and change the way we work quite drastically.
 
 I expect it to start where the work is quick and clearly defined. This could be exploratory analyses in research and early development, where being 90 or 95 % correct may be enough, or standard work packages such as an NCA, a base popPK model or a simple biomarker model. For these, the workflow is rule-based and known beforehand, so a stronger level of automation is possible (provided that a human still owns the key parts of the analysis). Clinical development in a regulated environment will take longer, for the obvious reasons, and so will the more complicated analyses, where domain knowledge is also limited. Adoption surely needs a risk-based approach, because the more we automate, the more trust we put into the system that performs the analysis.
 
@@ -118,19 +118,19 @@ I think it helps to think about what would make you trust the work of an experie
 
 So even with good benchmarks, what is the role of the human after all?
 
-[^teamlead]: I never was one, but thats how I imagine it ;-)
+[^teamlead]: I have never been one, but that's how I imagine it ;-)
 
 ## Thought 5: The human stays in the lead
 
 In the long run, we will have agentic workflows, because the capability is there. But owning the decision and the analysis, and making sure it is verified, will remain an important part of our work. So for now, we still need humans in the lead (and in the loop). I also think that an expert who steers the agentic system in the right direction can make it much, much more powerful. Even if the base capability is there, someone who sees the bigger picture, understands what needs to be done and gives the right instructions at the right time can make a huge difference. So the human should stay in the lead, and that human needs expert knowledge. As I said before, accountability, especially in our field, stays human, and so does steering the overall direction. Steering means converting what stakeholders need into instructions for the agent, and pointing it the right way based on expert knowledge.
 
-Maybe Riemann shows this too. The proof was done with agentic AI, probably to 99 %. But I would guess that the steering by a human who was very deep in the problem made a huge difference, even though probably no human has read (nor understood) the whole proof. This is just my naive way of thinking about how this proof came about[^noidea].
+Maybe Riemann shows this too. The proof was done with agentic AI, probably to 99 %. But I would guess that the steering by a human who was very deep in the problem made a huge difference, even though probably no human has read (or understood) the whole proof. This is just my naive way of thinking about how this proof came about[^noidea].
 
 Overall, there is definitely a tension between agentic automation and understanding. The more we automate, the less we understand of what was done. Yet owning a decision means understanding it. The modern AI dilemma.
 
 So if a human has to own the output and the decision, how do we make agentic output reviewable?
 
-[^noidea]: I have no idea about the details, of course
+[^noidea]: I have no idea about the details, of course.
 
 ## Thought 6: Review is the new bottleneck
 
@@ -184,13 +184,13 @@ With the skills changing this much, we also need to think about the next generat
 
 ## Thought 10: We need new ways of teaching the next generation
 
-We need ways to teach this new way of interacting with agentic AI, because it is now simply a reality in pharmacometrics. At the same time, some things keep their value. This includes understanding, especially the mental model of what is going on in a PmX analysis and what to watch out for, the essentials, and critical thinking. I think these will be more important than ever. You can only think critically if you have a sense of what is going on. Spotting a hallucination or an error needs a good mental model, and so does steering the agent in the right direction. Without it, there is no human in the lead.
+We need ways to teach this new way of interacting with agentic AI, because it is now simply a reality in pharmacometrics. At the same time, some things keep their value. This includes understanding, especially the mental model of what is going on in a PMx analysis and what to watch out for, the essentials, and critical thinking. I think these will be more important than ever. You can only think critically if you have a sense of what is going on. Spotting a hallucination or an error needs a good mental model, and so does steering the agent in the right direction. Without it, there is no human in the lead.
 
-Here is my worry. It helped me very much to sit in front of NONMEM and R code without any LLM help and dig deeper, because that was conceptually challenging. Now even a complete beginner can write working code for NONMEM, and quickly get reasonable output. Really understanding what the system is doing in the background is something different. Was the approach the agent took the right one? Is it aligned with the goal of the analysis? Since running code comes so much quicker, people may not understand the concepts any more.
+Here is my worry. It helped me very much to sit in front of NONMEM and R code without any LLM help and dig deeper, because that was conceptually challenging. Now even a complete beginner can write working code for NONMEM and quickly get reasonable output. Really understanding what the system is doing in the background is something different. Was the approach the agent took the right one? Is it aligned with the goal of the analysis? Since running code comes so much quicker, people may not understand the concepts any more.
 
 However, there is a counter-argument, and I believe it too. You now have a pharmacometric expert that is friendly, very patient and available 24/7. It's called an LLM. It can visualise everything and explain everything at exactly the level you need. And if we're honest, nobody really enjoyed going deep into the NONMEM documentation to find one piece of information. If you use it the right way and still want to understand everything, you can get into the field much quicker, and understand concepts faster and maybe better. So maybe the next generation simply teaches itself?
 
-The talent pipeline drying out is a problem however. We see it in other white-collar jobs as well. For example, lawyers typically learned how things work through the basic tasks in a law firm. If that part is replaced, the way into the field is missing. That is not sustainable, because once the seniors retire we still need a talent pipeline.
+The talent pipeline drying out is a problem, however. We see it in other white-collar jobs as well. For example, lawyers typically learned how things work through the basic tasks in a law firm. If that part is replaced, the way into the field is missing. That is not sustainable, because once the seniors retire we still need a talent pipeline.
 
 At which point do we stop understanding each and every line of code, and trust the agent to convert our ideas into a proper analysis? It might arrive at a point where people don't need to learn code any more and only need to instruct the agent and understand the system. In pharmacometrics this would obviously take much longer than in other fields. It's not a strong take and I'm not sure, but it might go in this direction.
 
@@ -200,6 +200,6 @@ Based on the current trends and the proven capabilities, the overall direction s
 
 A few words on where I come from. ChatGPT was introduced at the end of November 2022, and already in 2023 I worked with LLMs for my own start-up, [Relaxed ins Stex](https://relaxed-ins-stex.de/), which is essentially an LLM-driven exam preparation platform for pharmacy students in Germany. Back then, I called LLMs repeatedly through the API, learned a lot about prompt engineering, and built content-generating pipelines that ran in production and had to produce correct output. That's why I now follow the agentic AI revolution closely, and that's also why I contribute to the [ISoP agentic workflows working group](https://github.com/AIML-SIG/Agentic-workflows). I think a lot, for my start-up and for my work in pharmacometrics, about how agentic AI can be applied in a meaningful and responsible manner.
 
-The overall goal is to find solutions that meet the needs and specialities of our domain, while also making use of the power of automation. After handing in my thesis in early 2027, I plan to continue with this and I hope that my understanding of pharmacometrics, paired with hands-on experience with agentic AI, can be of value there. I'm looking forward to a first role outside of academia where I can contribute!
+The overall goal is to find solutions that meet the needs and specialities of our domain, while also making use of the power of automation. After handing in my thesis in early 2027, I plan to continue with this, and I hope that my understanding of pharmacometrics, paired with hands-on experience with agentic AI, can be of value there. I'm looking forward to a first role outside of academia where I can contribute!
 
 Thank you.
