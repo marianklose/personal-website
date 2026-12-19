@@ -1,1 +1,22 @@
-/* css styles */
+#about-me p a {
+    color: inherit;
+    text-decoration: underline dotted #617386 1.5px;
+    text-underline-offset: .2em;
+}
+
+#about-me p a:hover,
+#about-me p a:focus-visible {
+    color: #155878;
+    text-decoration: underline solid currentColor 1.5px;
+}
+
+.quarto-about-trestles .about-entity img.about-image {
+    max-width: 85%;
+    /* Override Quarto's fixed inline height when the portrait shrinks. */
+    height: auto !important;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 0 0 2px #b4cfe9, 0 6px 20px rgb(34 67 106 / 10%);
+}

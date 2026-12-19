@@ -6,9 +6,9 @@ author:
     url: https://github.com/marianklose
     orcid: 0009-0005-1706-6289
 date: 2026-10-06
-categories: [pharmacometrics, bayesian, TDM, methotrexate, IATDMCT]
+categories: [Bayesian methods, Precision dosing]
 draft: false
-image: preview.png
+image: thumbnail.webp
 execute:
   eval: false
 format:

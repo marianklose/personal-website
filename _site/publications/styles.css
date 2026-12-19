@@ -1,3 +1,93 @@
+/* Keep the year list visible when Quarto's scroll navigation cannot initialise locally. */
+#TOC > ul.collapse {
+    display: block;
+}
+
+.pub-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .25rem .9rem;
+    color: #485566;
+    font-size: .9rem;
+}
+
+.pub-controls button {
+    min-height: 44px;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: #155eb0;
+    font-weight: 600;
+}
+
+.pub-controls .pub-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: 0 .85rem;
+    background: white;
+    color: #233247;
+    border: 1px solid #becbda;
+    border-radius: .55rem;
+}
+
+.pub-controls .pub-toggle:hover,
+.pub-toggle[aria-expanded="true"] {
+    background: #f2f7fd;
+    border-color: #749dca;
+}
+
+.pub-toggle[aria-expanded="true"] .bi-chevron-down {
+    transform: rotate(180deg);
+}
+
+.pub-reset:hover {
+    text-decoration: underline;
+}
+
+#pub-options:not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+    gap: .3rem;
+    margin-top: .6rem;
+    padding: .5rem;
+    border: 1px solid #d5dfe9;
+    border-radius: .65rem;
+}
+
+#pub-options label {
+    display: flex;
+    align-items: center;
+    gap: .45rem;
+    min-height: 44px;
+    padding: .4rem .55rem;
+    border-radius: .4rem;
+    cursor: pointer;
+}
+
+#pub-options label:hover,
+#pub-options label:has(:checked) {
+    background: #f1f6fc;
+}
+
+#pub-options input {
+    cursor: pointer;
+    width: 1rem;
+    height: 1rem;
+    accent-color: #155eb0;
+}
+
+.pub-count {
+    margin-left: auto;
+    color: #485566;
+    font-size: .85rem;
+}
+
+.pub-filters {
+    margin: 1.15rem 0;
+}
+
 .pub-years p {
     display: flex;
     flex-wrap: wrap;
@@ -11,9 +101,9 @@
     font-variant-numeric: tabular-nums;
 }
 
-.pub-year > p {
+.pub-year > p:not([hidden]) {
     display: grid;
-    grid-template-columns: 6rem minmax(0, 1fr);
+    grid-template-columns: 7.25rem minmax(0, 1fr);
     gap: .32rem 1rem;
     margin: 0;
     padding: 1.2rem 0;
@@ -21,7 +111,7 @@
     break-inside: avoid;
 }
 
-.pub-year > p + p {
+.pub-year > p:not([hidden]) ~ p:not([hidden]) {
     border-top: 1px solid #e4e9ef;
 }
 
@@ -86,8 +176,22 @@
 }
 
 @media (max-width: 640px) {
-    .pub-year > p {
-        grid-template-columns: auto 1fr;
+    .pub-controls {
+        gap: 0 .6rem;
+        font-size: .85rem;
+    }
+
+    .pub-controls .pub-toggle {
+        gap: .35rem;
+        padding: 0 .6rem;
+    }
+
+    .pub-toggle .bi-funnel {
+        display: none;
+    }
+
+    .pub-year > p:not([hidden]) {
+        grid-template-columns: auto minmax(0, 1fr);
         gap: .4rem .65rem;
     }
 
@@ -105,7 +209,15 @@
         display: contents;
     }
 
-    .pub-type {
+    .pub-heading .pub-type {
         justify-self: start;
+        white-space: normal;
+        text-align: center;
+    }
+}
+
+@media print {
+    .pub-filters, .pub-years {
+        display: none;
     }
 }

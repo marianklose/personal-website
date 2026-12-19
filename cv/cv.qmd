@@ -1,339 +1,150 @@
 ---
-title: "CV" 
-toc: true
+pagetitle: "Curriculum vitae"
+toc: false
 format:
   html:
-    css: styles.css
-    toc: false
+    css: cv.css
 comments: false
+resources:
+  - Marian-Klose-CV.pdf
 ---
 
-## Education {.section-title}
-
-::: {.grid}
-::: {.g-col-3}
-2023 – Present
-:::
-::: {.g-col-6}
-**Doctoral Studies (expected completion: end of 2026)**  
-:::
-::: {.g-col-3}
-*PharMetrX program*
-:::
+::: {.cv-header}
+::: {.cv-tools}
+[Curriculum vitae]{.cv-label}
+<a class="cv-download" href="Marian-Klose-CV.pdf" download><i class="bi bi-download" aria-hidden="true"></i> Download CV (PDF)</a>
 :::
 
-::: {.grid}
-::: {.g-col-3}
-2022
-:::
-::: {.g-col-6}
-**License to Practise as a Pharmacist**
-:::
-::: {.g-col-3}
-*LaGeSo, Berlin*
+::: {.cv-identity}
+<img src="../img/profile.webp" width="92" height="92" alt="">
+
+::: {.cv-name}
+# Marian Klose {.unlisted .unnumbered}
+
+[Pharmacist and PhD student in pharmacometrics]{.cv-role}
 :::
 :::
 
-::: {.grid}
-::: {.g-col-3}
-2017 – 2021
+::: {.cv-summary}
+In my PhD, I use full Bayesian forecasting with Hamiltonian Monte Carlo to estimate each patient’s risk of delayed elimination after high-dose methotrexate. I also use nonlinear mixed-effects (NLME) modelling to quantify how formulation differences affect the pharmacokinetics and pharmacodynamics of PEGylated liposomal doxorubicin.
 :::
-::: {.g-col-6}
-**Pharmacy Studies (8 semesters)**
-:::
-::: {.g-col-3}
-*Freie Universität Berlin*
+
+::: {.cv-links}
+[Publications and talks](../publications/publications.qmd)
+[Email](mailto:marian.klose@fu-berlin.de)
+[LinkedIn](https://www.linkedin.com/in/marian-klose/)
+[GitHub](https://github.com/marianklose)
+[ORCID](https://orcid.org/0009-0005-1706-6289)
 :::
 :::
 
-::: {.grid}
-::: {.g-col-3}
+## Research and projects {#research}
+
+Mar 2023 – present
+:   **Doctoral researcher** at Freie Universität Berlin\
+    [PharMetrX graduate research training program](https://www.pharmetrx.de/index.php/students/profile/marian-klose.html)\
+    To inform decisions at the bedside, I compare Bayesian forecasting methods for model-informed precision dosing in oncology. To inform decisions in early clinical drug development, I use NLME modelling to quantify differences in drug exposure and response across PEGylated liposomal doxorubicin formulations.\
+    [Thesis submission planned for early 2027.]{.cv-note}
+
+Current
+:   **Contributor** to the ISoP AI/ML Special Interest Group\
+    I help the [Agentic Workflows group](https://github.com/AIML-SIG/Agentic-workflows) benchmark AI agents on pharmacometric tasks. In September 2026, I presented [Practical foundations for agentic workflows in pharmacometrics](https://www.youtube.com/watch?v=7-t7TSBriQA) to the group.
+
+2023
+:   **Founder** of [Relaxed ins Stex](https://relaxed-ins-stex.de/)\
+    I built an exam preparation platform that uses large language models to help pharmacy students study for their state exams.
+
+## Awards {#award}
+
+Sep 2026
+:   **IATDMCT Best Young Scientist Poster Communication Award**\
+    For my [PharmacoFlash presentation](../posts/mtx_risk_calculator_pharmacoflash/index.qmd) on predicting delayed methotrexate elimination, presented in Rennes, France. [Award announcement](https://www.bcp.fu-berlin.de/en/pharmazie/faecher/klinische_pharmazie/arbeitsgruppe_kloft/news/Marian-Klose-receives-Communication-Award-at-IATDMCT-2026.html)
+
+## Earlier experience {#experience}
+
+Oct – Dec 2022
+:   **Intern in TMCP Data Science** at Boehringer Ingelheim\
+    Helped automate the evaluation and reporting of NLME model runs.
+
+2021 – 2022
+:   **Short-term scholar** at the University of Florida’s Center for Pharmacometrics and Systems Pharmacology\
+    Used physiologically based pharmacokinetic modelling to study how genetic variation and other drugs affect oxycodone exposure.
+
+May – Oct 2021
+:   **Pre-registration pharmacist** at Medios Apotheke an der Charité, Berlin\
+    Completed a six-month placement in community pharmacy.
+
+2020
+:   **Teaching assistant** at Charité, Berlin\
+    Supported laboratory classes and oral exams in medical microbiology, virology and infection prevention.
+
+Aug – Sep 2019
+:   **Research intern** with PharMetrX\
+    Evaluated an NLME-based dosing tool for meropenem use in critically ill patients.
+
+Dec 2017 – Dec 2019
+:   **Student assistant** with PharMetrX\
+    Helped organise the program’s anniversary and provided administrative support.
+
+Sep – Oct 2018
+:   **Intern** at Sanofi\
+    Contributed to a white paper on modelling and simulation in paediatric type 2 diabetes.
+
+## Education and qualifications {#education}
+
+Jul 2022
+:   **Licence to practise as a pharmacist** issued by LAGeSo, Berlin
+
+Apr 2017 – Mar 2021
+:   **Pharmacy studies** at Freie Universität Berlin\
+    Ranked in the top 1.6% of pharmacy graduates in Germany by final grade.
+
 2015 – 2017
-:::
-::: {.g-col-6}
-**Chemistry and Biochemistry Studies (3 semesters)**
-:::
-::: {.g-col-3}
-*FU and HU Berlin*
-:::
-:::
+:   **Chemistry and biochemistry studies** at Freie Universität Berlin and Humboldt-Universität zu Berlin, three semesters
 
-::: {.grid}
-::: {.g-col-3}
 2006 – 2014
-:::
-::: {.g-col-6}
-**Secondary School**
-:::
-::: {.g-col-3}
-*St. Ursula Gymnasium Attendorn*
-:::
-:::
+:   **Secondary education (A-levels)** at St. Ursula Gymnasium, Attendorn
 
+## Skills and languages {#skills}
 
-## Work Experience {.section-title}
+Modelling
+:   NONMEM, GastroPlus, Stan/Torsten
 
-::: {.grid}
-::: {.g-col-3}
-Oct 22 – Dec 22
-:::
-::: {.g-col-6}
-**Intern**  
-Worked on automated evaluation and reporting of NLME modelling runs. 
-:::
-::: {.g-col-3}
-*Boehringer Ingelheim, TMCP Data Science*
-:::
-:::
+Programming
+:   R, Shiny, Python, agentic AI
 
-::: {.grid}
-::: {.g-col-3}
-Nov 21 – Apr 22
-:::
-::: {.g-col-6}
-**Short-term Scholar**  
-Performed PBPK modeling and simulation to explore drug-drug and gene-drug interactions of oxycodone.
-:::
-::: {.g-col-3}
-*CPSP, University of Florida*
-:::
-:::
+Writing and reporting
+:   LaTeX, Microsoft Office, Quarto, R Markdown
 
-::: {.grid}
-::: {.g-col-3}
-May 21 – Oct 21
-:::
-::: {.g-col-6}
-**Pre-registration Pharmacist**   
-Internship in a community pharmacy.
-:::
-::: {.g-col-3}
-*Medios Apotheke an der Charité, Berlin*
-:::
-:::
+Languages
+:   German (native), English (fluent)
 
-::: {.grid}
-::: {.g-col-3}
-Jul 20 – Mar 20
-:::
-::: {.g-col-6}
-**Teaching Assistant**  
-Supported lab exercises and oral exams in “Medical Microbiology, Virology, and Infection Prevention.”
-:::
-::: {.g-col-3}
-*Charité University Hospital, Berlin*  
-:::
-:::
+## Courses and training {#training}
 
-::: {.grid}
-::: {.g-col-3}
-Dec 17 – Dec 19
-:::
-::: {.g-col-6}
-**Student Assistant**  
-Coordinated aspects of the PharMetrX anniversary celebration and provided administrative support.
-:::
-::: {.g-col-3}
-*PharMetrX program*
-:::
-:::
-
-::: {.grid}
-::: {.g-col-3}
-Aug 19 – Sep 19
-:::
-::: {.g-col-6}
-**Intern**  
-Evaluation of a risk-assessment tool for meropenem administration in critically ill patients.
-:::
-::: {.g-col-3}
-*PharMetrX program*
-:::
-:::
-
-::: {.grid}
-::: {.g-col-3}
-Sep 18 – Oct 18
-:::
-::: {.g-col-6}
-**Intern**   
-Contributed to a white paper on challenges and opportunities of modeling and simulation in pediatric type 2 diabetes.
-:::
-::: {.g-col-3}
-*Sanofi*
-:::
-:::
-
-
-
-## Miscellaneous {.section-title}
-
-::: {.grid}
-::: {.g-col-3}
-2018 – 2021
-:::
-::: {.g-col-6}
-**Member of the Institutes and Students Council**  
-Represented student interests.
-:::
-::: {.g-col-3}
-*Freie Universität Berlin*
-:::
-:::
-
-::: {.grid}
-::: {.g-col-3}
-2017 – 2021
-:::
-::: {.g-col-6}
-**Elected Speaker of the Semester and Treasurer**  
-Organized semester affairs and finances; mediated between students and lecturers.
-:::
-::: {.g-col-3}
-*Freie Universität Berlin*
-:::
-:::
-
-::: {.grid}
-::: {.g-col-3}
-2014 – 2015
-:::
-::: {.g-col-6}
-**Work and Travel**  
-12 months of work and travel.
-:::
-::: {.g-col-3}
-*Australia, New Zealand, Singapore*
-:::
-:::
-
-
-
-## Language Skills {.section-title}
-
-::: {.grid}
-::: {.g-col-3}
-German
-:::
-::: {.g-col-9}
-**Native**
-:::
-:::
-
-::: {.grid}
-::: {.g-col-3}
-English
-:::
-::: {.g-col-9}
-**Fluent**
-:::
-:::
-
-
-
-## Computer Skills {.section-title}
-
-::: {.grid}
-::: {.g-col-3}
-Microsoft Office
-:::
-::: {.g-col-9}
-**Intermediate**
-:::
-:::
-
-::: {.grid}
-::: {.g-col-3}
-LaTeX
-:::
-::: {.g-col-9}
-**Intermediate**
-:::
-:::
-
-::: {.grid}
-::: {.g-col-3}
-GastroPlus
-:::
-::: {.g-col-9}
-**Intermediate**
-:::
-:::
-
-::: {.grid}
-::: {.g-col-3}
-NONMEM
-:::
-::: {.g-col-9}
-**Intermediate**
-:::
-:::
-
-::: {.grid}
-::: {.g-col-3}
-R
-:::
-::: {.g-col-9}
-**Intermediate**
-:::
-:::
-
-::: {.grid}
-::: {.g-col-3}
-Python
-:::
-::: {.g-col-9}
-**Intermediate**
-:::
-:::
-
-
-
-## Courses and Training {.section-title}
-
-::: {.grid}
-::: {.g-col-3}
 2025
-:::
-::: {.g-col-9}
-Nonlinear Mixed Effects Modeling Workflows using Pumas
-:::
-:::
+:   Nonlinear Mixed Effects Modeling Workflows using Pumas
 
-
-::: {.grid}
-::: {.g-col-3}
 2023 – 2024
-:::
-::: {.g-col-9}
-PharMetrX A1 – A5 Modules
-:::
-:::
+:   PharMetrX modules A1–A5
 
-::: {.grid}
-::: {.g-col-3}
 2022
-:::
-::: {.g-col-9}
-Pharmacometrics Spring School – Modeling Using MonolixSuite (Lixoft)
-:::
-:::
+:   Pharmacometrics Spring School, Modeling Using MonolixSuite (Lixoft)
 
-::: {.grid}
-::: {.g-col-3}
 2022
-:::
-::: {.g-col-9}
-MATLAB/SimBiology Workshop – Introduction to PBPK Modeling with SimBiology
-:::
-:::
+:   MATLAB/SimBiology workshop, Introduction to PBPK Modeling with SimBiology
 
-::: {.grid}
-::: {.g-col-3}
 2021
-:::
-::: {.g-col-9}
-Python – Data Science, Machine Learning & Neural Networks (Udemy)
-:::
-:::
+:   Python, Data Science, Machine Learning & Neural Networks (Udemy)
 
+## Service and other experience {#service}
+
+2018 – 2021
+:   **Institutes and Students Council member** at Freie Universität Berlin\
+    Represented student interests on the council.
+
+2017 – 2021
+:   **Elected semester representative and treasurer** at Freie Universität Berlin\
+    Managed semester finances and mediated between students and lecturers.
+
+2014 – 2015
+:   **Work and travel** in Australia, New Zealand and Singapore

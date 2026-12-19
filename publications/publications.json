@@ -86,7 +86,7 @@
     "authors": "Klose M, Marschner D, Knott M, Wendler J, Müller-Kühnle J, Kovar L, Nyhoegen C, Meltzow A, Jensch A, Hartung N, Huisinga W, Michelet R, Mc Laughlin AM, Illerhaus G, Kloft C",
     "status": "Under review",
     "venue": "CPT: Pharmacometrics & Systems Pharmacology",
-    "date": "2026"
+    "date": "2026-12"
   },
   {
     "type": "manuscript",
@@ -110,6 +110,15 @@
     "date": "2026-09-29",
     "url": "https://secure.key4events.com/key4register/images/client/2000/files/Book%20abstract%202027.pdf#page=1327",
     "link_label": "Abstract 00215 (PDF)"
+  },
+  {
+    "type": "presentation",
+    "title": "Practical foundations for agentic workflows in pharmacometrics",
+    "authors": "Klose M",
+    "venue": "Agentic Workflows working group, ISoP AI/ML Special Interest Group",
+    "date": "2026-09-17",
+    "url": "https://www.youtube.com/watch?v=7-t7TSBriQA",
+    "link_label": "Recording"
   },
   {
     "type": "presentation",
@@ -264,14 +273,6 @@
   },
   {
     "type": "contribution",
-    "title": "MTX Risk Calculator",
-    "description": "An R Shiny app that uses Bayesian forecasting to estimate the risk of delayed methotrexate elimination after high-dose methotrexate.",
-    "date": "2026-12-04",
-    "url": "https://mtxriskcalculator.bcp.fu-berlin.de/",
-    "link_label": "Web application"
-  },
-  {
-    "type": "contribution",
     "title": "From point estimates to probabilities: why model-informed precision dosing should quantify uncertainty",
     "authors": "Klose M",
     "status": "Submitted",
@@ -282,7 +283,7 @@
   {
     "type": "award",
     "title": "IATDMCT Best Young Scientist Poster Communication Award",
-    "description": "For my PharmacoFlash talk on the MTX Risk Calculator.",
+    "description": "For my PharmacoFlash talk on predicting delayed methotrexate elimination.",
     "venue": "IATDMCT & SFPT, Rennes, France",
     "date": "2026-09",
     "url": "https://www.bcp.fu-berlin.de/en/pharmazie/faecher/klinische_pharmazie/arbeitsgruppe_kloft/news/Marian-Klose-receives-Communication-Award-at-IATDMCT-2026.html",

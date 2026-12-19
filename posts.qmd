@@ -7,3 +7,43 @@ listing:
   sort: "date desc" # can also sort on more than one field
   categories: true # allows you to sort posts by assigned categories 
 ---
+
+```{=html}
+<div class="mb-3" id="blog-topics" hidden>
+  <label for="blog-topic" class="form-label fw-semibold">Filter by topic</label>
+  <select id="blog-topic" class="form-select" style="min-height:44px"></select>
+</div>
+<script>
+// Use Quarto's own category list and filtering when the sidebar is hidden.
+document.addEventListener("DOMContentLoaded", () => {
+  const categories = [...document.querySelectorAll(".quarto-listing-category .category")];
+  if (!categories.length) return;
+  const menu = document.getElementById("blog-topics");
+  const select = document.getElementById("blog-topic");
+  for (const category of categories) {
+    select.add(new Option(category.textContent.trim()));
+    category.tabIndex = 0;
+    category.setAttribute("role", "button");
+    category.addEventListener("keydown", event => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        category.click();
+      }
+    });
+  }
+  select.addEventListener("change", () => categories[select.selectedIndex].click());
+  function syncSelection() {
+    select.selectedIndex = Math.max(0, categories.findIndex(c => c.classList.contains("active")));
+    categories.forEach((c, i) => c.setAttribute("aria-pressed", String(i === select.selectedIndex)));
+  }
+  const changes = new MutationObserver(syncSelection);
+  changes.observe(categories[0].parentElement, {subtree: true, attributeFilter: ["class"]});
+  syncSelection();
+  function syncVisibility() {
+    menu.hidden = categories[0].offsetWidth > 0;
+  }
+  syncVisibility();
+  new ResizeObserver(syncVisibility).observe(categories[0]);
+});
+</script>
+```

@@ -1,0 +1,233 @@
+/* Keep the CV independent of the site's blog and publications layouts. */
+main.content {
+    --ink: #192f48;
+    --accent: #136766;
+    --line: #d6e1e6;
+    color: #384b5c;
+    line-height: 1.5;
+}
+
+.cv-header {
+    border-top: 3px solid var(--accent);
+    padding-top: .8rem;
+    margin: .5rem 0 2rem;
+}
+
+.cv-tools p, .cv-links p {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .6rem 1.1rem;
+}
+
+.cv-tools p {
+    justify-content: space-between;
+    margin-bottom: .75rem;
+}
+
+.cv-label {
+    color: var(--accent);
+    font-size: .79rem;
+    font-weight: 650;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+.cv-tools a.cv-download {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    background: white;
+    color: var(--ink);
+    border: 1px solid #bdcbd5;
+    border-radius: .35rem;
+    padding: .5rem .75rem;
+    font-size: .86rem;
+    font-weight: 600;
+    min-height: 44px;
+}
+
+.cv-tools a.cv-download:hover, .cv-tools a.cv-download:focus-visible {
+    background: #edf6f6;
+    border-color: var(--accent);
+}
+
+.cv-tools i {
+    margin-right: .45rem;
+}
+
+.cv-identity {
+    display: flex;
+    align-items: center;
+    gap: clamp(.85rem, 3vw, 1.35rem);
+    margin: 1.25rem 0;
+}
+
+.cv-identity img {
+    width: clamp(4.2rem, 18vw, 5.65rem);
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 0 1px #8db4bc;
+}
+
+.cv-identity p {
+    margin: 0;
+}
+
+.cv-header h1 {
+    font: bold clamp(2.2rem, 6vw, 3rem)/1.1 Georgia, serif;
+    color: var(--ink);
+    margin: 0 0 .35rem;
+    letter-spacing: -.035em;
+}
+
+.cv-role {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+main.content a {
+    text-underline-offset: .18em;
+    text-decoration-thickness: 1px;
+    color: #115b87;
+}
+
+.cv-links p {
+    font-weight: 600;
+    font-size: .94rem;
+}
+
+main.content h2 {
+    color: var(--ink);
+    font-size: 1.36rem;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: .55rem;
+    margin: 1.8rem 0 1rem;
+}
+
+main.content dl {
+    display: grid;
+    grid-template-columns: 9.5rem minmax(0, 1fr);
+    gap: 1.1rem 1.25rem;
+    font-size: .97rem;
+}
+
+main.content dt {
+    color: var(--accent);
+    font-size: .91em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    padding-top: .1rem;
+}
+
+main.content dd, main.content dd p {
+    margin: 0;
+}
+
+main.content dd strong {
+    color: var(--ink);
+    font-size: 1.04em;
+}
+
+.cv-note {
+    display: inline-block;
+    font-style: italic;
+    margin-top: .25rem;
+}
+
+#skills dl, #training dl {
+    row-gap: .55rem;
+}
+
+@media (max-width: 640px) {
+    main.content dl {
+        display: block;
+    }
+    main.content dt {
+        margin: 1.1rem 0 .2rem;
+    }
+    .cv-tools p {
+        gap: .3rem;
+    }
+    .cv-label {
+        letter-spacing: .06em;
+    }
+    .cv-header h1 {
+        font-size: clamp(1.48rem, 7.3vw, 2.2rem);
+    }
+    .cv-role {
+        font-size: .96rem;
+    }
+    .cv-header {
+        margin-top: 0;
+    }
+}
+
+@page {
+    size: A4;
+    margin: 15mm 17mm;
+}
+
+@media print {
+    #quarto-header, #quarto-margin-sidebar, footer, .cv-tools .cv-download,
+    .anchorjs-link, #quarto-back-to-top, .termsfeed-com---nb {
+        display: none !important;
+    }
+    html, body, main.content {
+        font-size: 10pt;
+        line-height: 1.28;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    #quarto-content, main.content {
+        display: block;
+        width: 100%;
+        max-width: none;
+    }
+    .cv-header {
+        margin: 0 0 1em;
+    }
+    .cv-header h1 {
+        font-size: 23pt;
+    }
+    .cv-header p {
+        margin-bottom: .55em;
+    }
+    main.content h2 {
+        font-size: 13pt;
+        margin: 1em 0 .65em;
+        padding-bottom: .25em;
+        break-after: avoid;
+    }
+    main.content dl {
+        display: grid;
+        gap: .55rem 1.25rem;
+        margin-bottom: 0;
+    }
+    main.content dt {
+        margin: 0;
+    }
+    main.content dd {
+        break-inside: avoid;
+    }
+    main.content a {
+        text-decoration: none;
+    }
+    .cv-links a {
+        display: none;
+    }
+    .cv-links p::before {
+        content: "marian.klose@fu-berlin.de     marian-klose.com     ORCID 0009-0005-1706-6289";
+        white-space: pre-wrap;
+    }
+    #education {
+        break-before: page;
+    }
+    #education h2 {
+        margin-top: 0;
+    }
+}

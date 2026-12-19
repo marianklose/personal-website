@@ -4,32 +4,44 @@ toc: false
 about:
     template: trestles
     image-width: 15em
+    image-shape: round
     links:
         - icon: linkedin
           text: LinkedIn
           url: https://www.linkedin.com/in/marian-klose/
+          target: _blank
+          rel: noopener noreferrer
         - icon: github
-          text: Github
+          text: GitHub
           url: https://github.com/marianklose
+          target: _blank
+          rel: noopener noreferrer
         - icon: envelope
           text: Email
           url: mailto:marian.klose@fu-berlin.de
+          target: _blank
+          rel: noopener noreferrer
         - text: "{{< iconify academicons:google-scholar >}} Google Scholar"
           href: "https://scholar.google.com/citations?user=Ir81TxwAAAAJ&hl=de"
+          target: _blank
+          rel: noopener noreferrer
         - text: '{{< iconify simple-icons:orcid >}} ORCID'
           href: "https://orcid.org/0009-0005-1706-6289"
-image: img/marian_klose.png
+          target: _blank
+          rel: noopener noreferrer
+image: img/profile.webp
+image-alt: "Marian Klose"
 comments: false
 ---
 
 ## About me
 
-<div style="text-align: justify;">
+Hi there! I'm Marian Klose, a final-year PhD student at [Freie Universität Berlin](https://www.bcp.fu-berlin.de/pharmazie/faecher/klinische_pharmazie/arbeitsgruppe_kloft/mitarbeiter/Doktoranden_innen/klose_marian/index.html){target="_blank" rel="noopener noreferrer"} and part of the [PharMetrX graduate research training program](https://www.pharmetrx.de/index.php/students/profile/marian-klose.html){target="_blank" rel="noopener noreferrer"}. After submitting my thesis in early 2027, I will help integrate [agentic AI workflows](https://www.youtube.com/watch?v=7-t7TSBriQA){target="_blank" rel="noopener noreferrer"} powered by large language models into pharmacometrics.
 
-Hi there! I'm Marian Klose, currently a final-year PhD student at Freie Universitaet Berlin, and part of the PharMetrX graduate research training program.
+How did I end up here? I got into pharmacometrics early on in my pharmacy studies and loved the mix of computer science, pharmacy, and math. After graduation, I spent six months at the University of Florida's [Center for Pharmacometrics and Systems Pharmacology](https://cpsp.pharmacy.ufl.edu/){target="_blank" rel="noopener noreferrer"} and three months as an intern at Boehringer Ingelheim. I was still fascinated by pharmacometrics, so I applied to the PharMetrX program. And here I am today!
 
-How did I end up here? During my pharmacy studies I got into pharmacometrics pretty early on and loved the mix of computer science, pharmacy, and math. After my graduation, I headed to Florida for six months to work at the University of Florida's Center for Pharmacometrics and Systems Pharmacology, and also did a three-month internship at Boehringer Ingelheim to see if my interest would remain steady. And I was still fascinated by pharmacometrics, so I decided to start my PhD and applied to the PharMetrX program. And here I am today!
+I learned R and NONMEM before LLMs came along. In 2023, I founded [Relaxed ins Stex](https://relaxed-ins-stex.de/){target="_blank" rel="noopener noreferrer"}, a startup that uses LLMs to help pharmacy students prepare for their exams. During my PhD, I started exploring how AI agents could help with pharmacometric analyses. I now help the [ISoP Agentic Workflows group](https://github.com/AIML-SIG/Agentic-workflows){target="_blank" rel="noopener noreferrer"} benchmark how well these agents perform on pharmacometric tasks.
 
-Thankfully, there are many helpful blogs and articles available that break down complex topics into simpler, more accessible concepts. Whenever I come across a concept I don’t fully understand (which happens quite often), I try to explain it to myself using a Quarto or RMarkdown document. Since I’m anyways creating these documents for myself, I thought I might as well share them as little blog posts. My goal really isn’t to produce perfectly polished content, but rather to document my own learning process and potentially help others who might be facing the same challenges.
+I've learned a lot from other people's blogs. When I'm trying to wrap my head around a concept, I often write a Quarto document to explain it to myself. Some of those notes end up [on my blog](posts.qmd){target="_blank" rel="noopener noreferrer"}. I hope they help you, too!
 
-</div>
+Feel free to reach out by [email](mailto:marian.klose@fu-berlin.de){target="_blank" rel="noopener noreferrer"} or connect with me on [LinkedIn](https://www.linkedin.com/in/marian-klose/){target="_blank" rel="noopener noreferrer"}.

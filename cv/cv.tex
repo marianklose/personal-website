@@ -1,0 +1,59 @@
+% Build with python cv/build_pdf.py. Content comes from cv.qmd and publications.json.
+\documentclass[fontsize=11pt,style=classic]{komacv}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,geometry,tikz}
+\renewcommand*{\familydefault}{\sfdefault}
+\geometry{a4paper,top=20mm,bottom=22mm,left=20mm,right=20mm,footskip=11mm}
+\definecolor{ink}{HTML}{192F48}
+\definecolor{accent}{HTML}{136766}
+\definecolor{link}{HTML}{115B87}
+\definecolor{slate}{HTML}{394D5F}
+\colorlet{seccolor}{ink}
+\colorlet{secbarcolor}{accent}
+\colorlet{hintcolor}{accent}
+\renewcommand*{\title}{Curriculum vitae}
+\renewcommand*{\firstname}{Marian}
+\renewcommand*{\familyname}{Klose}
+\setlength{\hintscolwidth}{34mm}
+\setlength{\afterelementsvspace}{2.4mm}
+\setkomafont{hintfont}{\small\sffamily}
+\setkomafont{section}{\Large\bfseries}
+\pagestyle{scrheadings}
+\clearpairofpagestyles
+\ifoot{\normalfont\sffamily\small\color{slate}Marian Klose\quad Curriculum vitae}
+\ofoot{\normalfont\sffamily\small\color{slate}\thepage\,/\,\totalpagemark}
+\newcommand{\record}[3]{%
+  \cvitem[4mm]{\small #1\newline\footnotesize\color{slate}#2}{%
+    \raggedright\fontsize{10}{12.2}\selectfont #3}}
+\hypersetup{colorlinks=true,urlcolor=link,linkcolor=link}
+\begin{document}
+\hypersetup{pdftitle={Marian Klose - Curriculum vitae},pdfauthor={Marian Klose},
+  urlcolor=link,linkcolor=link}
+\hyphenpenalty=10000
+\color{slate}\raggedbottom
+\input{role.tex}
+\noindent\begin{minipage}[c]{34mm}
+\raggedleft
+\begin{tikzpicture}
+  \begin{scope}
+    \clip (0,0) circle (14mm);
+    \node[inner sep=0pt] at (0,0) {\includegraphics[height=28mm]{portrait.png}};
+  \end{scope}
+  \draw[accent!65,line width=.5pt] (0,0) circle (14.7mm);
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{131mm}
+  {\Huge\color{ink}\firstname~\textbf{\familyname}}\par
+  \vspace{1.5mm}{\large\color{accent}\role}\par
+  \vspace{2mm}\small
+  \href{mailto:marian.klose@fu-berlin.de}{marian.klose@fu-berlin.de}\quad
+  \href{https://marian-klose.com/}{marian-klose.com}\quad
+  \href{https://orcid.org/0009-0005-1706-6289}{ORCID 0009-0005-1706-6289}
+\end{minipage}\par
+\vspace{3mm}
+{\raggedright\small\input{summary.tex}\par}
+\input{experience.tex}
+\clearpage
+\section{Publications, talks and other contributions}
+\input{publications.tex}
+\end{document}

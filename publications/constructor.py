@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import json
 import sys
+from collections import Counter
 from datetime import date
 from itertools import groupby
 from pathlib import Path
@@ -43,6 +44,8 @@ toc-depth: 2
 format:
   html:
     css: styles.css
+resources:
+  - filters.js
 comments: false
 ---
 
@@ -52,14 +55,42 @@ comments: false
 """
 
 
+def render_filters(items: list[dict]) -> str:
+    counts = Counter(pub["type"] for pub in items)
+    options = "\n".join(
+        f'<label><input type="checkbox" value="{kind}" autocomplete="off">'
+        f'<span class="pub-type pub-{kind}">{label}</span>'
+        f'<span class="pub-count">{counts[kind]}</span></label>'
+        for kind, (label, _) in TYPES.items() if counts[kind]
+    )
+    return f"""
+```{{=html}}
+<div class="pub-filters" hidden>
+  <div class="pub-controls">
+    <button type="button" class="pub-toggle" aria-expanded="false" aria-controls="pub-options">
+      <i class="bi bi-funnel" aria-hidden="true"></i> Filter by type
+      <i class="bi bi-chevron-down" aria-hidden="true"></i>
+    </button>
+    <span role="status"></span>
+    <button type="button" class="pub-reset" hidden>Show all</button>
+  </div>
+  <fieldset id="pub-options" hidden>
+    <legend class="visually-hidden">Show one or more contribution types</legend>
+    {options}
+  </fieldset>
+</div>
+<script src="filters.js" defer></script>
+```
+"""
+
+
 def format_date(iso: str) -> str:
-    """Keep the supplied precision without inventing months or days."""
+    """Display month and year while retaining exact dates for sorting."""
     if len(iso) == 4 and iso.isdigit():
         return iso
     if len(iso) == 7:
-        return date.fromisoformat(iso + "-01").strftime("%b %Y")
-    day = date.fromisoformat(iso)
-    return f"{day.day} {day:%b %Y}"
+        iso += "-01"
+    return date.fromisoformat(iso).strftime("%B %Y")
 
 
 def render_entry(pub: dict, *, first_of_type: bool, first_in_year: bool) -> str:
@@ -102,6 +133,11 @@ def render_entry(pub: dict, *, first_of_type: bool, first_in_year: bool) -> str:
     return "\n".join(lines)
 
 
+def publication_order(p: dict) -> tuple:
+    """Keep papers under review first within their year on the site and in the CV."""
+    return p["date"][:4], p.get("status") == "Under review", p["date"]
+
+
 def main() -> int:
     if not JSON_PATH.exists():
         print(f"Error: {JSON_PATH} not found.", file=sys.stderr)
@@ -116,14 +152,10 @@ def main() -> int:
     unknown = {p["type"] for p in items} - TYPES.keys()
     if unknown:
         raise ValueError(f"Unknown publication types: {sorted(unknown)}")
-    # Pin work under review within its own year. Preserve source order on ties.
-    items.sort(
-        key=lambda p: (p["date"][:4], p.get("status") == "Under review", p["date"]),
-        reverse=True,
-    )
+    items.sort(key=publication_order, reverse=True)
     years = {year: list(group) for year, group in groupby(items, lambda p: p["date"][:4])}
     links = " ".join(f"[{year}](#year-{year})" for year in years)
-    chunks = [YAML_HEADER, f"\n::: {{.pub-years .d-md-none}}\n{links}\n:::\n"]
+    chunks = [YAML_HEADER, render_filters(items), f"\n::: {{.pub-years .d-md-none}}\n{links}\n:::\n"]
     seen = set()
     for year, entries in years.items():
         chunks.append(f"\n## {year} {{#year-{year} .pub-year}}\n")
