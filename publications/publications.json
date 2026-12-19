@@ -1,146 +1,291 @@
 [
   {
     "type": "publication",
-    "title": "Evaluation of the MeroRisk Calculator, A User-Friendly Tool to Predict the Risk of Meropenem Target Non-Attainment in Critically Ill Patients",
-    "authors": "Liebchen U, <u>Klose M</u>, Paal M, Vogeser M, Zoller M, Schroeder I, Schmitt L, Huisinga W, Michelet R, Zander J, Scharf C, Weinelt FA, Kloft C",
-    "date": "2021-04-20",
-    "journal": "Antibiotics",
-    "doi": "10.3390/antibiotics10040468"
+    "title": "TLD-1, a novel liposomal doxorubicin, in patients with solid tumors: Comparative pharmacokinetics and final results of a multicenter phase 1 study (SAKK 65/16)",
+    "authors": "Klose M, Colombo I, Gobat K, Koster KL, Haefliger S, Rabaglio M, Bastian S, Schwitter M, Zürrer-Härdi U, Eckhardt K, Hayoz S, Halbherr S, Sessa C, Michelet R, Mc Laughlin AM, Hess D, Stathis A, Kloft C, Joerger M",
+    "venue": "Clinical Pharmacokinetics",
+    "ref": "65(2), 217–228",
+    "date": "2026-02",
+    "online": "2025-11-18",
+    "doi": "10.1007/s40262-025-01588-z",
+    "note": "Shared first authorship with Ilaria Colombo"
   },
   {
-    "type": "abstract",
-    "title": "Using microdose-based activity measurement to individualise dosing of cytochrome P450 metabolised drugs: a case study with yohimbine and tamoxifen",
-    "authors": "Michelet R, Weinelt F, <u>Klose M</u>, Mc Laughlin AM, Kluwe F, Montefusco-Pereira C, Van Dyk M, Vay M, Huisinga W, Kloft C, Mikus G",
-    "date": "2021-09-02",
-    "journal": "PAGE 2021",
-    "url": "https://www.page-meeting.org/default.asp?abstract=9807"
+    "type": "publication",
+    "title": "A model-informed clinical trial simulation tool with a graphical user interface for Duchenne muscular dystrophy",
+    "authors": "Kim J, Morales JF, Kang S, Klose M, Willcocks RJ, Daniels MJ, Belfiore-Oshan R, Walter GA, Rooney WD, Vandenborne K, Kim S",
+    "venue": "CPT: Pharmacometrics & Systems Pharmacology",
+    "ref": "14(11), 1765–1774",
+    "date": "2025-11",
+    "online": "2024-10-03",
+    "doi": "10.1002/psp4.13246"
   },
   {
-    "type": "abstract",
-    "title": "The Impact of UGT2B7 and CYP2D6 Gene-Drug- and CYP-mediated Drug-Drug-Interactions on Oxycodone and Oxymorphone Pharmacokinetics using PBPK Modelling",
-    "authors": "<u>Klose M</u>, Schmidt S, Cristofoletti R",
-    "date": "2022-10-30",
-    "journal": "ACoP13",
-    "url": "https://www.go-acop.org/?abstract=413"
+    "type": "publication",
+    "title": "Population pharmacokinetics of TLD-1, a novel liposomal doxorubicin, in a phase I trial",
+    "authors": "Mc Laughlin AM, Hess D, Michelet R, Colombo I, Haefliger S, Bastian S, Rabaglio M, Schwitter M, Fischer S, Eckhardt K, Hayoz S, Kopp C, Klose M, Sessa C, Stathis A, Halbherr S, Huisinga W, Joerger M, Kloft C",
+    "venue": "Cancer Chemotherapy and Pharmacology",
+    "ref": "94(3), 349–360",
+    "date": "2024-09",
+    "online": "2024-06-15",
+    "doi": "10.1007/s00280-024-04679-z"
+  },
+  {
+    "type": "publication",
+    "title": "Type 1 diabetes prevention clinical trial simulator: Case reports of model-informed drug development tool",
+    "authors": "Morales JF, Klose M, Hoffert Y, Podichetty JT, Burton J, Schmidt S, Romero K, O'Doherty I, Martin F, Campbell-Thompson M, Haller MJ, Atkinson MA, Kim S",
+    "venue": "CPT: Pharmacometrics & Systems Pharmacology",
+    "ref": "13(8), 1309–1316",
+    "date": "2024-08",
+    "online": "2024-07-03",
+    "doi": "10.1002/psp4.13193"
   },
   {
     "type": "publication",
     "title": "TLD-1, a novel liposomal doxorubicin, in patients with advanced solid tumors: Dose escalation and expansion part of a multicenter open-label phase I trial (SAKK 65/16)",
-    "authors": "Colombo I, Koster KL, Holer L, Haefliger S, Rabaglio M, Bastian S, Schwitter M, Eckhardt K, Hayoz S, Mc Laughlin AM, Kloft C, <u>Klose M</u>, Halbherr S, Baumgartner C, Sessa C, Stathis A, Hess D, Joerger M",
-    "date": "2024-02-02",
-    "journal": "European Journal of Cancer",
+    "authors": "Colombo I, Koster KL, Holer L, Haefliger S, Rabaglio M, Bastian S, Schwitter M, Eckhardt K, Hayoz S, Mc Laughlin AM, Kloft C, Klose M, Halbherr S, Baumgartner C, Sessa C, Stathis A, Hess D, Joerger M",
+    "venue": "European Journal of Cancer",
+    "ref": "201, 113588",
+    "date": "2024-04",
+    "online": "2024-02-02",
     "doi": "10.1016/j.ejca.2024.113588"
   },
   {
     "type": "publication",
     "title": "Exploring the impact of CYP2D6 and UGT2B7 gene-drug interactions, and CYP-mediated DDI on oxycodone and oxymorphone pharmacokinetics using physiologically-based pharmacokinetic modeling and simulation",
-    "authors": "<u>Klose M</u>, Cristofoletti R, Silva CM, Mangal N, Turgeon J, Michaud V, Lesko LJ, Schmidt S",
-    "date": "2024-03-01",
-    "journal": "European Journal of Pharmaceutical Sciences",
+    "authors": "Klose M, Cristofoletti R, Silva CM, Mangal N, Turgeon J, Michaud V, Lesko LJ, Schmidt S",
+    "venue": "European Journal of Pharmaceutical Sciences",
+    "ref": "194, 106689",
+    "date": "2024-03",
+    "online": "2024-01-01",
     "doi": "10.1016/j.ejps.2023.106689"
   },
   {
     "type": "publication",
-    "title": "Population pharmacokinetics of TLD-1, a novel liposomal doxorubicin, in a phase I trial",
-    "authors": "Mc Laughlin AM, Hess D, Michelet R, Colombo I, Haefliger S, Bastian S, Rabaglio M, Schwitter M, Fischer S, Eckhardt K, Hayoz S, Kopp C, <u>Klose M</u>, Sessa C, Stathis A, Halbherr S, Huisinga W, Joerger M, Kloft C",
-    "date": "2024-06-15",
-    "journal": "Cancer Chemotherapy and Pharmacology",
-    "doi": "10.1007/s00280-024-04679-z"
+    "title": "Evaluation of the MeroRisk Calculator, A User-Friendly Tool to Predict the Risk of Meropenem Target Non-Attainment in Critically Ill Patients",
+    "authors": "Liebchen U, Klose M, Paal M, Vogeser M, Zoller M, Schroeder I, Schmitt L, Huisinga W, Michelet R, Zander J, Scharf C, Weinelt FA, Kloft C",
+    "venue": "Antibiotics",
+    "ref": "10(4), 468",
+    "date": "2021-04",
+    "online": "2021-04-20",
+    "doi": "10.3390/antibiotics10040468"
   },
   {
-    "type": "abstract",
-    "title": "Machine learning-driven flattening of model priors: A comparative simulation study across multiple compounds",
-    "authors": "<u>Klose M</u>, Thoma F, Kovar L, Huisinga W, Michelet R, Kloft C",
-    "date": "2024-06-26",
-    "journal": "PAGE 2024",
-    "url": "https://www.page-meeting.org/default.asp?abstract=10858"
+    "type": "proceedings",
+    "title": "Prior-Fitted Functional Flows: In-Context Generative Models for Pharmacokinetics",
+    "authors": "Ojeda C, Hartung N, Kavwele PK, Jahn T, Kumar P, Klose M, Huisinga W, Sánchez RJ, Faroughy DA",
+    "venue": "42nd Conference on Uncertainty in Artificial Intelligence (UAI)",
+    "ref": "PMLR 337, 5040–5059",
+    "date": "2026-08-06",
+    "url": "https://proceedings.mlr.press/v337/ojeda26a.html",
+    "link_label": "Proceedings",
+    "preprint": "10.48550/arXiv.2604.17670"
   },
   {
-    "type": "publication",
-    "title": "Type 1 diabetes prevention clinical trial simulator: Case reports of model-informed drug development tool",
-    "authors": "Morales JF, <u>Klose M</u>, Hoffert Y, Podichetty JT, Burton J, Schmidt S, Romero K, O'Doherty I, Martin F, Campbell-Thompson M, Haller MJ, Atkinson MA, Kim S",
-    "date": "2024-07-03",
-    "journal": "CPT: Pharmacometrics & Systems Pharmacology",
-    "doi": "10.1002/psp4.13193"
+    "type": "manuscript",
+    "title": "Comparison of maximum a posteriori, Laplace, and Hamiltonian Monte Carlo for Bayesian forecasting: delayed methotrexate elimination as a case study",
+    "authors": "Klose M, Marschner D, Knott M, Wendler J, Müller-Kühnle J, Kovar L, Nyhoegen C, Meltzow A, Jensch A, Hartung N, Huisinga W, Michelet R, Mc Laughlin AM, Illerhaus G, Kloft C",
+    "status": "Under review",
+    "venue": "CPT: Pharmacometrics & Systems Pharmacology",
+    "note": "Shared first authorship with Dominik Marschner"
   },
   {
-    "type": "publication",
-    "title": "A model-informed clinical trial simulation tool with a graphical user interface for Duchenne muscular dystrophy",
-    "authors": "Kim J, Morales JF, Kang S, <u>Klose M</u>, Willcocks RJ, Daniels MJ, Belfiore-Oshan R, Walter GA, Rooney WD, Vandenborne K, Kim S",
-    "date": "2024-10-03",
-    "journal": "CPT: Pharmacometrics & Systems Pharmacology",
-    "doi": "10.1002/psp4.13246"
+    "type": "manuscript",
+    "title": "Direct and hybrid machine learning show no consistent advantage over full Bayesian NLME forecasting of delayed methotrexate elimination",
+    "authors": "Klose M, Marschner D, Knott M, Wendler J, Müller-Kühnle J, Kovar L, Nyhoegen C, Meltzow A, Jensch A, Hartung N, Huisinga W, Michelet R, Mc Laughlin AM, Illerhaus G, Kloft C",
+    "status": "In preparation",
+    "note": "Shared first authorship with Dominik Marschner"
   },
   {
-    "type": "abstract",
-    "title": "TLD-1 – A novel liposomal doxorubicin formulation, in patients with advanced solid tumors: Final results of a multicenter, open-label, cross-over phase I study (SAKK 65/16)",
-    "authors": "Joerger M, <u>Klose M</u>, Colombo I, Koster K, Gobat K, Haefliger S, Rabaglio M, Bastian S, Schwitter M, Eckhardt K, Hayoz S, Halbherr S, Sessa C, Michelet R, Mc Laughlin A, Hess D, Kloft C, Stathis A",
-    "date": "2025-03-03",
-    "journal": "ESMO TAT 2025",
-    "url": "https://oncologypro.esmo.org/meeting-resources/esmo-targeted-anticancer-therapies-congress-2025/tld-1-a-novel-liposomal-doxorubicin-formulation-in-patients-with-advanced-solid-tumors-final-results-of-a-multicenter-open-label-cross-over-p"
+    "type": "manuscript",
+    "title": "Formulation-specific disposition of PEGylated liposomal doxorubicin and exposure–safety for mucocutaneous toxicity: a joint population pharmacokinetic analysis of TLD-1 and Caelyx",
+    "authors": "Klose M, Mc Laughlin AM, Colombo I, Gobat K, Kovar L, Koster KL, Haefliger S, Rabaglio M, Bastian S, Schwitter M, Zürrer-Härdi U, Eckhardt K, Hayoz S, Halbherr S, Sessa C, Hess D, Stathis A, Michelet R, Joerger M, Kloft C",
+    "status": "In preparation"
   },
   {
     "type": "presentation",
-    "title": "A Bayesian-NLME approach identifies patients at risk of delayed MTX elimination if informative TDM data is provided",
-    "authors": "<u>Klose M</u>, Marschner D, Knott M, Wendler J, Müller-Kühnle J, Kovar L, Huisinga W, Nyhoegen C, Michelet R, Mc Laughlin AM, Illerhaus G, Kloft C",
-    "date": "2025-05-16",
-    "journal": "PK/PD Expert Meeting 2025 — Best Presentation Award Session",
-    "url": "https://www.pkpd-expertentreffen.de/"
-  },
-  {
-    "type": "abstract",
-    "title": "A Bayesian-NLME approach identifies patients at risk of delayed MTX elimination if informative TDM data is provided",
-    "authors": "<u>Klose M</u>, Marschner D, Knott M, Wendler J, Müller-Kühnle J, Kovar L, Huisinga W, Nyhoegen C, Michelet R, Mc Laughlin AM, Illerhaus G, Kloft C",
-    "date": "2025-06-04",
-    "journal": "PAGE 2025",
-    "url": "https://www.page-meeting.org/default.asp?abstract=11507"
-  },
-  {
-    "type": "publication",
-    "title": "TLD-1, a novel liposomal doxorubicin, in patients with solid tumors: Comparative pharmacokinetics and final results of a multicenter phase 1 study (SAKK 65/16)",
-    "authors": "<u>Klose M</u>, Colombo I, Gobat K, Koster KL, Haefliger S, Rabaglio M, Bastian S, Schwitter M, Zürrer-Härdi U, Eckhardt K, Hayoz S, Halbherr S, Sessa C, Michelet R, Mc Laughlin AM, Hess D, Stathis A, Kloft C, Joerger M",
-    "date": "2025-11-18",
-    "journal": "Clinical Pharmacokinetics",
-    "doi": "10.1007/s40262-025-01588-z"
-  },
-  {
-    "type": "publication",
-    "title": "Prior-fitted functional flow: In-context generative models for pharmacokinetics (preprint)",
-    "authors": "Ojeda C, Hartung N, Huisinga W, Jahn T, Kavwele PK, <u>Klose M</u>, Kumar P, Sánchez RJ, Faroughy DA",
-    "date": "2026-04-19",
-    "journal": "arXiv",
-    "doi": "10.48550/arXiv.2604.17670"
-  },
-  {
-    "type": "abstract",
-    "title": "Prior-fitted amortized generative neural networks models for population pharmacokinetics",
-    "authors": "Ojeda Marin CA, Sanchéz RJ, Hartung N, Huisinga W, Kumar P, <u>Klose M</u>, Jahn T, Faroughy DA",
-    "date": "2026-06-03",
-    "journal": "PAGE 2026",
-    "url": "https://www.page-meeting.org/default.asp?abstract=12101"
-  },
-  {
-    "type": "abstract",
-    "title": "Prospective randomised controlled trial on model-informed precision dosing (MIPD) for ustekinumab and vedolizumab in inflammatory bowel diseases (MOVE-IT): A Bayesian framework incorporating parameter uncertainty",
-    "authors": "Widigson ESK, Braun K, Duvnjak Z, <u>Klose M</u>, Frimor C, Anilkumar K, Huisinga W, Steenholdt C, Ainsworth MA, Kloft C",
-    "date": "2026-06-03",
-    "journal": "PAGE 2026",
-    "url": "https://www.page-meeting.org/default.asp?abstract=12045"
-  },
-  {
-    "type": "abstract",
-    "title": "Direct and hybrid machine learning approaches do not outperform NLME-based full Bayesian forecasting for early identification of delayed methotrexate elimination",
-    "authors": "<u>Klose M</u>, Marschner D, Knott M, Wendler J, Müller-Kühnle J, Nyhoegen C, Hartung N, Huisinga W, Michelet R, Mc Laughlin AM, Illerhaus G, Kloft C",
-    "date": "2026-06-03",
-    "journal": "PAGE 2026",
-    "url": "https://www.page-meeting.org/default.asp?abstract=11877"
+    "title": "MTX Risk Calculator: A Full Bayesian NLME-based Decision Support Tool for Individualized Risk Predictions After High-Dose Methotrexate in CNS Lymphoma",
+    "authors": "Klose M, Marschner D, Knott M, Wendler J, Müller-Kühnle J, Nyhoegen C, Hartung N, Huisinga W, Michelet R, Mc Laughlin AM, Illerhaus G, Kloft C",
+    "venue": "PharmacoFlash, IATDMCT & SFPT, Rennes, France",
+    "date": "2026-09-29",
+    "url": "https://secure.key4events.com/key4register/images/client/2000/files/Book%20abstract%202027.pdf#page=1327",
+    "link_label": "Abstract 00215 (PDF)"
   },
   {
     "type": "presentation",
     "title": "Bringing quantitative approaches to the bedside: Forecasting the risk of delayed methotrexate elimination",
-    "authors": "<u>Klose M</u>",
+    "authors": "Klose M",
+    "venue": "15th Global Gators Symposium, Salzburg, Austria",
     "date": "2026-06-06",
-    "journal": "15th Global Gators Symposium 2026",
-    "url": "https://pharmacy.ufl.edu/global-gators-symposium/15th-global-gators-symposium-program/"
+    "url": "https://pharmacy.ufl.edu/global-gators-symposium/15th-global-gators-symposium-program/",
+    "link_label": "Program"
+  },
+  {
+    "type": "presentation",
+    "title": "Predictive performance and clinical utility of MAP-, Laplace-, and HMC-based Bayesian forecasting for delayed methotrexate elimination in CNS lymphoma",
+    "authors": "Klose M",
+    "venue": "15th PharMetrX Symposium, Weimar, Germany",
+    "date": "2026-04-23",
+    "url": "https://www.pharmetrx.de/event/15th-pharmetrx-symposium.html",
+    "link_label": "Program"
+  },
+  {
+    "type": "presentation",
+    "title": "From data to decisions: how NLME-based full Bayesian forecasting and machine learning can help inform post-infusion care after high-dose methotrexate administration",
+    "authors": "Klose M",
+    "venue": "106th PharMetrX & Research Group Meeting, Freie Universität Berlin, Germany",
+    "date": "2026-02-23",
+    "url": "https://www.pharmetrx.de/event/106th-pharmetrx-research-group-meeting.html",
+    "link_label": "Program"
+  },
+  {
+    "type": "presentation",
+    "title": "A Bayesian-NLME approach identifies patients at risk of delayed MTX elimination if informative TDM data is provided",
+    "authors": "Klose M, Marschner D, Knott M, Wendler J, Müller-Kühnle J, Kovar L, Huisinga W, Nyhoegen C, Michelet R, Mc Laughlin AM, Illerhaus G, Kloft C",
+    "venue": "27th PK/PD Expert Meeting, Bad Dürkheim, Germany",
+    "date": "2025-05-16",
+    "url": "https://www.pharmetrx.de/news/young-pk-pd-scientist-oral-presentation-by-marian-klose.html",
+    "link_label": "PharMetrX announcement"
+  },
+  {
+    "type": "presentation",
+    "title": "To Flatten or To Sharpen? Evaluating Bayesian Prior Modifications in a MIPD-Setting",
+    "authors": "Klose M",
+    "venue": "95th PharMetrX & Research Group Meeting, University of Potsdam, Germany",
+    "date": "2024-03-25",
+    "url": "https://www.pharmetrx.de/event/94th-pharmetrx-research-group-meeting-up.html",
+    "link_label": "Program"
+  },
+  {
+    "type": "abstract",
+    "title": "Direct and hybrid machine learning approaches do not outperform NLME-based full Bayesian forecasting for early identification of delayed methotrexate elimination",
+    "authors": "Klose M, Marschner D, Knott M, Wendler J, Müller-Kühnle J, Nyhoegen C, Hartung N, Huisinga W, Michelet R, Mc Laughlin AM, Illerhaus G, Kloft C",
+    "venue": "PAGE 34, Dubrovnik, Croatia",
+    "date": "2026-06-03",
+    "url": "https://www.page-meeting.org/Abstracts/direct-and-hybrid-machine-learning-approaches-do-not-outperform-nlme-based-full-bayesian-forecasting-for-early-identification-of-delayed-methotrexate-elimination/",
+    "link_label": "Abstract 11877"
+  },
+  {
+    "type": "abstract",
+    "title": "Prior-fitted amortized generative neural networks models for population pharmacokinetics",
+    "authors": "Ojeda Marin CA, Sanchéz RJ, Hartung N, Huisinga W, Kumar P, Klose M, Jahn T, Faroughy DA",
+    "venue": "PAGE 34, Dubrovnik, Croatia",
+    "date": "2026-06-03",
+    "url": "https://www.page-meeting.org/Abstracts/prior-fitted-amortized-generative-neural-networks-models-for-population-pharmacokinetics/",
+    "link_label": "Abstract 12101"
+  },
+  {
+    "type": "abstract",
+    "title": "Prospective randomised controlled trial on model-informed precision dosing (MIPD) for ustekinumab and vedolizumab in inflammatory bowel diseases (MOVE-IT): A Bayesian framework incorporating parameter uncertainty",
+    "authors": "Widigson ESK, Braun K, Duvnjak Z, Klose M, Frimor C, Anilkumar K, Huisinga W, Steenholdt C, Ainsworth MA, Kloft C",
+    "venue": "PAGE 34, Dubrovnik, Croatia",
+    "date": "2026-06-03",
+    "url": "https://www.page-meeting.org/Abstracts/prospective-randomised-controlled-trial-on-model-informed-precision-dosing-mipd-for-ustekinumab-and-vedolizumab-in-inflammatory-bowel-diseases-move-it-a-bayesian-framework-incorporating-parameter/",
+    "link_label": "Abstract 12045"
+  },
+  {
+    "type": "abstract",
+    "title": "A Bayesian-NLME approach identifies patients at risk of delayed MTX elimination if informative TDM data is provided",
+    "authors": "Klose M, Marschner D, Knott M, Wendler J, Müller-Kühnle J, Kovar L, Huisinga W, Nyhoegen C, Michelet R, Mc Laughlin A, Illerhaus G, Kloft C",
+    "venue": "PAGE 33, Thessaloniki, Greece",
+    "date": "2025-06-04",
+    "url": "https://www.page-meeting.org/Abstracts/a-bayesian-nlme-approach-identifies-patients-at-risk-of-delayed-mtx-elimination-if-informative-tdm-data-is-provided/",
+    "link_label": "Abstract 11507"
+  },
+  {
+    "type": "abstract",
+    "title": "TLD-1 – A novel liposomal doxorubicin formulation, in patients with advanced solid tumors: Final results of a multicenter, open-label, cross-over phase I study (SAKK 65/16)",
+    "authors": "Joerger M, Klose M, Colombo I, Koster KL, Gobat K, Haefliger S, Rabaglio M, Bastian S, Schwitter M, Eckhardt K, Hayoz S, Halbherr S, Sessa C, Michelet R, Mc Laughlin A, Hess D, Kloft C, Stathis A",
+    "venue": "ESMO Targeted Anticancer Therapies Congress, Paris, France",
+    "ref": "35P · ESMO Open 10, 104193",
+    "date": "2025-03",
+    "doi": "10.1016/j.esmoop.2025.104193"
+  },
+  {
+    "type": "abstract",
+    "title": "Development and comparison of algorithms using nonlinear mixed-effects modeling and machine learning for the prediction of methotrexate clearance after high-dose administration of methotrexate in CNS lymphoma patients",
+    "authors": "Marschner D, Klose M, Illerhaus G, Kloft C",
+    "venue": "Intelligent Oncology Symposium, Freiburg, Germany",
+    "date": "2024-09-06",
+    "url": "https://www.intelligent-oncology.org/intelligent-oncology-symposium-2024/",
+    "link_label": "Symposium program"
+  },
+  {
+    "type": "abstract",
+    "title": "Machine learning-driven flattening of model priors: A comparative simulation study across multiple compounds",
+    "authors": "Klose M, Thoma F, Kovar L, Huisinga W, Michelet R, Kloft C",
+    "venue": "PAGE 32, Rome, Italy",
+    "date": "2024-06-26",
+    "url": "https://www.page-meeting.org/Abstracts/machine-learning-driven-flattening-of-model-priors-a-comparative-simulation-study-across-multiple-compounds/",
+    "link_label": "Abstract 10858"
+  },
+  {
+    "type": "abstract",
+    "title": "Higher pharmacokinetic/pharmacodynamic target attainment while reducing antibiotic consumption: Development and simulation-based evaluation of a model-informed precision dosing instrument for meropenem in intensive care patients",
+    "authors": "Weber FE, Weinelt FA, Trost U, Pfäfflin F, Theloe A, Kießling P, Klose M, Aulin LBS, Huisinga W, Wicha SG, Michelet R, Hennig S, Kloft C, Stegemann MS",
+    "venue": "16. Kongress für Infektionskrankheiten und Tropenmedizin (KIT), Leipzig, Germany",
+    "date": "2023-06-15",
+    "url": "https://kit-kongresse.de/wpkit/wp-content/uploads/KIT2023_Programm.pdf#page=20",
+    "link_label": "Program (PDF, Sy 18-FV-02)"
+  },
+  {
+    "type": "abstract",
+    "title": "Development and implementation of a model-informed precision dosing instrument for meropenem in critically ill: The TIAS study",
+    "authors": "Weber FE, Weinelt FA, Trost U, Pfäfflin F, Theloe A, Kießling P, Klose M, Aulin LBS, Huisinga W, Wicha SG, Michelet R, Hennig S, Stegemann MS, Kloft C",
+    "venue": "33rd European Congress of Clinical Microbiology and Infectious Diseases (ECCMID), Copenhagen, Denmark",
+    "date": "2023-04",
+    "url": "https://www.bcp.fu-berlin.de/en/pharmazie/faecher/klinische_pharmazie/arbeitsgruppe_kloft/publikationen/abstractbeitraege/index.html",
+    "link_label": "FU Berlin abstract list"
+  },
+  {
+    "type": "abstract",
+    "title": "The Impact of UGT2B7 and CYP2D6 Gene-Drug- and CYP-mediated Drug-Drug-Interactions on Oxycodone and Oxymorphone Pharmacokinetics using PBPK Modelling",
+    "authors": "Klose M, Schmidt S, Cristofoletti R",
+    "venue": "13th American Conference on Pharmacometrics (ACoP13), Aurora, CO, USA",
+    "date": "2022-10"
+  },
+  {
+    "type": "abstract",
+    "title": "Optimising meropenem dosing in the intensive care unit with a model-informed precision dosing tool: The TIAS study",
+    "authors": "Weinelt FA, Weber FE, Klose M, Stegemann M, Theloe A, Pfäfflin F, Achterberg S, Trost U, Huisinga W, Wicha S, Michelet R, Hennig S, Kloft C",
+    "venue": "Annual Meeting of the Deutsche Pharmazeutische Gesellschaft (DPhG), Marburg, Germany",
+    "date": "2022-09-15",
+    "url": "https://www.bcp.fu-berlin.de/en/pharmazie/faecher/klinische_pharmazie/arbeitsgruppe_kloft/publikationen/abstractbeitraege/index.html",
+    "link_label": "FU Berlin abstract list"
+  },
+  {
+    "type": "abstract",
+    "title": "Using microdose-based activity measurement to individualise dosing of cytochrome P450 metabolised drugs: a case study with yohimbine and tamoxifen",
+    "authors": "Michelet R, Weinelt F, Klose M, Mc Laughlin AM, Kluwe F, Montefusco-Pereira C, Van Dyk M, Vay M, Huisinga W, Kloft C, Mikus G",
+    "venue": "PAGE 29, online",
+    "date": "2021-09-03",
+    "url": "https://www.page-meeting.org/Abstracts/using-microdose-based-activity-measurement-to-individualise-dosing-of-cytochrome-p450-metabolised-drugs-a-case-study-with-yohimbine-and-tamoxifen/",
+    "link_label": "Abstract 9807"
+  },
+  {
+    "type": "contribution",
+    "title": "MTX Risk Calculator",
+    "description": "An R Shiny app that uses Bayesian forecasting to estimate the risk of delayed methotrexate elimination after high-dose methotrexate.",
+    "date": "2026-12-04",
+    "url": "https://mtxriskcalculator.bcp.fu-berlin.de/",
+    "link_label": "Web application"
+  },
+  {
+    "type": "contribution",
+    "title": "From point estimates to probabilities: why model-informed precision dosing should quantify uncertainty",
+    "authors": "Klose M",
+    "status": "Submitted",
+    "venue": "Compass (IATDMCT member magazine)",
+    "date": "2026-10-22",
+    "note": "Invited article"
+  },
+  {
+    "type": "award",
+    "title": "IATDMCT Best Young Scientist Poster Communication Award",
+    "description": "For my PharmacoFlash talk on the MTX Risk Calculator.",
+    "venue": "IATDMCT & SFPT, Rennes, France",
+    "date": "2026-09",
+    "url": "https://www.bcp.fu-berlin.de/en/pharmazie/faecher/klinische_pharmazie/arbeitsgruppe_kloft/news/Marian-Klose-receives-Communication-Award-at-IATDMCT-2026.html",
+    "link_label": "Award announcement"
   }
 ]
