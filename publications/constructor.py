@@ -5,9 +5,9 @@ Build publications.qmd from publications.json.
 Usage:
     python constructor.py
 
-Dates are ISO year-month or year-month-day. Use the issue month for
-journal articles and record early online publication separately.
-Manuscripts have a status instead of a publication date.
+Use YYYY, YYYY-MM or YYYY-MM-DD. Journal dates refer to the issue,
+with early online publication recorded separately. For manuscripts
+use the draft date or review year and include the manuscript status.
 
 Edit the JSON, re-run this script, then `quarto preview` / `quarto render`.
 """
@@ -17,21 +17,22 @@ from __future__ import annotations
 import json
 import sys
 from datetime import date
+from itertools import groupby
 from pathlib import Path
 
 HERE = Path(__file__).parent
 JSON_PATH = HERE / "publications.json"
 QMD_PATH = HERE / "publications.qmd"
 
-# Keep the original fragment identifiers for links to existing sections.
-SECTIONS = {
-    "publication": "Journal articles {#papers}",
-    "proceedings": "Conference papers",
-    "manuscript": "Manuscripts",
-    "presentation": "Talks {#presentations}",
-    "abstract": "Abstracts and posters {#abstractsposters}",
-    "contribution": "Other contributions",
-    "award": "Awards",
+# Badge label and former section ID, retained for incoming links.
+TYPES = {
+    "publication": ("Journal article", "papers"),
+    "proceedings": ("Conference paper", "conference-papers"),
+    "manuscript": ("Manuscript", "manuscripts"),
+    "presentation": ("Talk", "presentations"),
+    "abstract": ("Abstract/poster", "abstractsposters"),
+    "contribution": ("Other contribution", "other-contributions"),
+    "award": ("Award", "awards"),
 }
 
 YAML_HEADER = """\
@@ -52,27 +53,36 @@ comments: false
 
 
 def format_date(iso: str) -> str:
-    """Keep the supplied precision, e.g. 'Feb 2026' or '23 Feb 2026'."""
+    """Keep the supplied precision without inventing months or days."""
+    if len(iso) == 4 and iso.isdigit():
+        return iso
     if len(iso) == 7:
         return date.fromisoformat(iso + "-01").strftime("%b %Y")
     day = date.fromisoformat(iso)
     return f"{day.day} {day:%b %Y}"
 
 
-def render_entry(pub: dict) -> str:
-    lines = [f"**{pub['title']}**"]
+def render_entry(pub: dict, *, first_of_type: bool, first_in_year: bool) -> str:
+    kind = pub["type"]
+    label, old_id = TYPES[kind]
+    year = pub["date"][:4]
+    badge_id = f" #{old_id}" if first_of_type else ""
+    date_id = f" #{kind}-{year}" if first_in_year else ""
+    badge = f"[{label}]{{.pub-type .pub-{kind}{badge_id}}}"
+    lines = [
+        f"[{format_date(pub['date'])}]{{.pub-date{date_id}}}",
+        f"[{badge} **{pub['title']}**]{{.pub-heading}}",
+    ]
     if pub.get("authors"):
         names = pub["authors"].split(", ")
         authors = ", ".join(f"**{n}**" if n == "Klose M" else n for n in names)
         lines.append(f"[{authors}]{{.pub-authors}}")
     if pub.get("description"):
-        lines.append(pub["description"])
+        lines.append(f"[{pub['description']}]{{.pub-description}}")
 
     meta = []
     if pub.get("status"):
         meta.append(f"**{pub['status']}**")
-    if pub.get("date"):
-        meta.append(format_date(pub["date"]))
     if pub.get("venue"):
         meta.append(f"*{pub['venue']}*")
     if pub.get("ref"):
@@ -89,7 +99,7 @@ def render_entry(pub: dict) -> str:
     if pub.get("note"):
         meta.append(pub["note"])
     lines.append(f"[{' · '.join(meta)}]{{.pub-meta}}")
-    return "\\\n".join(lines)
+    return "\n".join(lines)
 
 
 def main() -> int:
@@ -103,37 +113,33 @@ def main() -> int:
         print(f"Error parsing {JSON_PATH.name}: {exc}", file=sys.stderr)
         return 1
 
-    unknown = {p["type"] for p in items} - SECTIONS.keys()
+    unknown = {p["type"] for p in items} - TYPES.keys()
     if unknown:
         raise ValueError(f"Unknown publication types: {sorted(unknown)}")
-    # Keep undated manuscripts in editorial order.
-    items.sort(key=lambda p: p.get("date", ""), reverse=True)
-
-    chunks: list[str] = [YAML_HEADER]
-    counts: dict[str, int] = {}
-
-    for type_, heading in SECTIONS.items():
-        subset = [p for p in items if p["type"] == type_]
-        counts[type_] = len(subset)
-        if not subset:
-            continue
-
-        chunks.append(f"\n## {heading}\n")
-        group_years = len({p["date"][:4] for p in subset if "date" in p}) > 1
-        current_year = None
-        for pub in subset:
-            year = pub.get("date", "")[:4]
-            if group_years and year and year != current_year:
-                chunks.append(f"\n### {year} {{#{type_}-{year}}}\n")
-                current_year = year
-            chunks.append("\n" + render_entry(pub) + "\n")
+    # Pin work under review within its own year. Preserve source order on ties.
+    items.sort(
+        key=lambda p: (p["date"][:4], p.get("status") == "Under review", p["date"]),
+        reverse=True,
+    )
+    years = {year: list(group) for year, group in groupby(items, lambda p: p["date"][:4])}
+    links = " ".join(f"[{year}](#year-{year})" for year in years)
+    chunks = [YAML_HEADER, f"\n::: {{.pub-years .d-md-none}}\n{links}\n:::\n"]
+    seen = set()
+    for year, entries in years.items():
+        chunks.append(f"\n## {year} {{#year-{year} .pub-year}}\n")
+        seen_this_year = set()
+        for pub in entries:
+            kind = pub["type"]
+            entry = render_entry(
+                pub, first_of_type=kind not in seen, first_in_year=kind not in seen_this_year
+            )
+            chunks.append(f"\n{entry}\n")
+            seen.add(kind)
+            seen_this_year.add(kind)
 
     QMD_PATH.write_text("".join(chunks), encoding="utf-8")
 
-    total = sum(counts.values())
-    print(f"Wrote {total} entries to {QMD_PATH.name}:")
-    for type_ in SECTIONS:
-        print(f"  {type_:>14}: {counts.get(type_, 0)}")
+    print(f"Wrote {len(items)} entries across {len(years)} years to {QMD_PATH.name}.")
 
     return 0
 

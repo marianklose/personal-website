@@ -7,8 +7,7 @@
     "ref": "65(2), 217–228",
     "date": "2026-02",
     "online": "2025-11-18",
-    "doi": "10.1007/s40262-025-01588-z",
-    "note": "Shared first authorship with Ilaria Colombo"
+    "doi": "10.1007/s40262-025-01588-z"
   },
   {
     "type": "publication",
@@ -87,20 +86,21 @@
     "authors": "Klose M, Marschner D, Knott M, Wendler J, Müller-Kühnle J, Kovar L, Nyhoegen C, Meltzow A, Jensch A, Hartung N, Huisinga W, Michelet R, Mc Laughlin AM, Illerhaus G, Kloft C",
     "status": "Under review",
     "venue": "CPT: Pharmacometrics & Systems Pharmacology",
-    "note": "Shared first authorship with Dominik Marschner"
+    "date": "2026"
   },
   {
     "type": "manuscript",
     "title": "Direct and hybrid machine learning show no consistent advantage over full Bayesian NLME forecasting of delayed methotrexate elimination",
     "authors": "Klose M, Marschner D, Knott M, Wendler J, Müller-Kühnle J, Kovar L, Nyhoegen C, Meltzow A, Jensch A, Hartung N, Huisinga W, Michelet R, Mc Laughlin AM, Illerhaus G, Kloft C",
     "status": "In preparation",
-    "note": "Shared first authorship with Dominik Marschner"
+    "date": "2026-11-02"
   },
   {
     "type": "manuscript",
     "title": "Formulation-specific disposition of PEGylated liposomal doxorubicin and exposure–safety for mucocutaneous toxicity: a joint population pharmacokinetic analysis of TLD-1 and Caelyx",
     "authors": "Klose M, Mc Laughlin AM, Colombo I, Gobat K, Kovar L, Koster KL, Haefliger S, Rabaglio M, Bastian S, Schwitter M, Zürrer-Härdi U, Eckhardt K, Hayoz S, Halbherr S, Sessa C, Hess D, Stathis A, Michelet R, Joerger M, Kloft C",
-    "status": "In preparation"
+    "status": "In preparation",
+    "date": "2026-09-21"
   },
   {
     "type": "presentation",

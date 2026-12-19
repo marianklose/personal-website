@@ -1,19 +1,111 @@
-main .level3 > h3 {
-    font-size: 1.15rem;
-    color: var(--bs-primary);
+.pub-years p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem 1rem;
+    font-weight: 600;
 }
 
-main .level2 p {
-    margin-bottom: 1.5rem;
+.pub-year > h2 {
+    margin-bottom: 0;
+    font-size: 1.55rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.pub-year > p {
+    display: grid;
+    grid-template-columns: 6rem minmax(0, 1fr);
+    gap: .32rem 1rem;
+    margin: 0;
+    padding: 1.2rem 0;
+    line-height: 1.45;
     break-inside: avoid;
 }
 
-.pub-authors,
-.pub-meta {
-    font-size: 0.92em;
+.pub-year > p + p {
+    border-top: 1px solid #e4e9ef;
 }
 
-.pub-meta {
-    color: var(--bs-secondary-color, #495057);
+.pub-year > p > span {
+    grid-column: 2;
     overflow-wrap: anywhere;
+}
+
+.pub-year .pub-date {
+    grid-column: 1;
+    padding-top: .13rem;
+    color: #4a5b70;
+    font-size: .88rem;
+    font-weight: 600;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.pub-heading {
+    color: #202c3b;
+    text-wrap: pretty;
+}
+
+.pub-type {
+    display: inline-block;
+    vertical-align: .08em;
+    padding: .18em .75em .23em;
+    margin-right: .25rem;
+    border-radius: 2em;
+    white-space: nowrap;
+    font-size: .76rem;
+    line-height: 1.35;
+    font-weight: 600;
+}
+
+.pub-publication  { color: #154e9e; background: #e2efff; }
+.pub-proceedings  { color: #6740a2; background: #eee6ff; }
+.pub-manuscript   { color: #4c5870; background: #e9edf4; }
+.pub-presentation { color: #006360; background: #d7f4f0; }
+.pub-abstract     { color: #964164; background: #fce6f0; }
+.pub-contribution { color: #376027; background: #e4f3dc; }
+.pub-award        { color: #845005; background: #fff0c8; }
+
+.pub-authors, .pub-description, .pub-meta {
+    color: #485566;
+    font-size: .91rem;
+    text-wrap: pretty;
+}
+
+.pub-authors strong, .pub-meta strong {
+    color: #233247;
+    white-space: nowrap;
+}
+
+.pub-meta a {
+    color: #155eb0;
+    text-underline-offset: .15em;
+}
+
+.pub-meta a:hover {
+    color: #0c407b;
+}
+
+@media (max-width: 640px) {
+    .pub-year > p {
+        grid-template-columns: auto 1fr;
+        gap: .4rem .65rem;
+    }
+
+    .pub-year > p > span, .pub-heading > strong {
+        grid-column: 1 / -1;
+    }
+
+    .pub-year .pub-date {
+        grid-column: 1;
+        padding: 0;
+        align-self: center;
+    }
+
+    .pub-heading {
+        display: contents;
+    }
+
+    .pub-type {
+        justify-self: start;
+    }
 }
