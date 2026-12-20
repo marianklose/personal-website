@@ -424,7 +424,7 @@
     "href": "cv/cv.html",
     "title": "Marian Klose",
     "section": "",
-    "text": "Curriculum vitae  Download CV (PDF)\n\n\n\n\n\nPharmacist and PhD student in pharmacometrics\n\n\n\nIn my PhD, I use full Bayesian forecasting with Hamiltonian Monte Carlo to estimate each patient’s risk of delayed elimination after high-dose methotrexate. I also use nonlinear mixed-effects (NLME) modelling to quantify how formulation differences affect the pharmacokinetics and pharmacodynamics of PEGylated liposomal doxorubicin.\n\n\nPublications and talks Email LinkedIn GitHub ORCID"
+    "text": "Curriculum vitae  Download CV (PDF)\n\n\n\n\n\nPharmacist and PhD student in pharmacometrics\n\n\n\nIn my PhD, I investigate (i) whether full Bayesian forecasting with Hamiltonian Monte Carlo can estimate the risk of delayed elimination after high-dose methotrexate and how its predictive accuracy compares with that of machine learning models, and (ii) how formulation differences affect the pharmacokinetics and pharmacodynamics of PEGylated liposomal doxorubicin using nonlinear mixed-effects (NLME) modelling and exposure–safety modelling.\n\n\nPublications and talks Email LinkedIn GitHub ORCID"
   },
   {
     "objectID": "cv/cv.html#education",
@@ -1117,7 +1117,7 @@
     "href": "cv/cv.html#research",
     "title": "Marian Klose",
     "section": "Research and projects",
-    "text": "Research and projects\n\nMar 2023 – present\n\nDoctoral researcher at Freie Universität Berlin\nPharMetrX graduate research training program\nTo inform decisions at the bedside, I compare Bayesian forecasting methods for model-informed precision dosing in oncology. To inform decisions in early clinical drug development, I use NLME modelling to quantify differences in drug exposure and response across PEGylated liposomal doxorubicin formulations.\nThesis submission planned for early 2027.\n\nCurrent\n\nContributor to the ISoP AI/ML Special Interest Group\nI help the Agentic Workflows group benchmark AI agents on pharmacometric tasks. In September 2026, I presented Practical foundations for agentic workflows in pharmacometrics to the group.\n\n2023\n\nFounder of Relaxed ins Stex\nI built an exam preparation platform that uses large language models to help pharmacy students study for their state exams."
+    "text": "Research and projects\n\nMar 2023 – present\n\nDoctoral researcher at Freie Universität Berlin\nPharMetrX graduate research training program\nModel-informed precision dosing and early clinical drug development in oncology.\nThesis submission planned for early 2027.\n\nCurrent\n\nContributor to the ISoP AI/ML Special Interest Group\nI help the Agentic Workflows group benchmark AI agents on pharmacometric tasks. In September 2026, I presented Practical foundations for agentic workflows in pharmacometrics to the group.\n\n2023\n\nFounder of Relaxed ins Stex\nI built an exam preparation platform that uses large language models to help pharmacy students study for their state exams."
   },
   {
     "objectID": "cv/cv.html#award",

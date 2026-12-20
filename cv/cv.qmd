@@ -26,7 +26,7 @@ resources:
 :::
 
 ::: {.cv-summary}
-In my PhD, I use full Bayesian forecasting with Hamiltonian Monte Carlo to estimate each patient’s risk of delayed elimination after high-dose methotrexate. I also use nonlinear mixed-effects (NLME) modelling to quantify how formulation differences affect the pharmacokinetics and pharmacodynamics of PEGylated liposomal doxorubicin.
+In my PhD, I investigate (i) whether full Bayesian forecasting with Hamiltonian Monte Carlo can estimate the risk of delayed elimination after high-dose methotrexate and how its predictive accuracy compares with that of machine learning models, and (ii) how formulation differences affect the pharmacokinetics and pharmacodynamics of PEGylated liposomal doxorubicin using nonlinear mixed-effects (NLME) modelling and exposure–safety modelling.
 :::
 
 ::: {.cv-links}
@@ -43,7 +43,7 @@ In my PhD, I use full Bayesian forecasting with Hamiltonian Monte Carlo to estim
 Mar 2023 – present
 :   **Doctoral researcher** at Freie Universität Berlin\
     [PharMetrX graduate research training program](https://www.pharmetrx.de/index.php/students/profile/marian-klose.html)\
-    To inform decisions at the bedside, I compare Bayesian forecasting methods for model-informed precision dosing in oncology. To inform decisions in early clinical drug development, I use NLME modelling to quantify differences in drug exposure and response across PEGylated liposomal doxorubicin formulations.\
+    Model-informed precision dosing and early clinical drug development in oncology.\
     [Thesis submission planned for early 2027.]{.cv-note}
 
 Current
