@@ -27,7 +27,7 @@ def tex(text):
 
 
 def href(url, label):
-    url = urljoin("https://marian-klose.com/cv/", url.replace(".qmd", ".html"))
+    url = urljoin("https://marian-klose.com/cv/", url.replace("/index.qmd", "/").replace(".qmd", ".html"))
     return rf"\href{{{tex(url)}}}{{{tex(label)}}}"
 
 

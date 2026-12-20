@@ -1,6 +1,15 @@
 {
   "hosting": {
-    "public": "_site",
+    "public": "_hosting",
+    "predeploy": "python prepare_hosting.py",
+    "redirects": [
+      { "regex": "^/index[.]html$", "destination": "/", "type": 301 },
+      { "regex": "^/cv/cv([.]html)?$", "destination": "/cv/", "type": 301 },
+      { "regex": "^/publications/publications([.]html)?$", "destination": "/publications/", "type": 301 },
+      { "regex": "^/posts([.]html|/)?$", "destination": "/blog/", "type": 301 },
+      { "regex": "^/(blog|cv|publications)/index[.]html$", "destination": "/:1/", "type": 301 },
+      { "regex": "^/posts/([^/]+)/index[.]html$", "destination": "/posts/:1/", "type": 301 }
+    ],
     "ignore": [
       "firebase.json",
       "**/.*",

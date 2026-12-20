@@ -4,5 +4,7 @@
 .Ruserdata
 
 /.quarto/
+/_hosting/
+/.firebase/hosting.*.cache
 
 **/*.quarto_ipynb
